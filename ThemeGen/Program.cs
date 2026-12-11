@@ -133,8 +133,6 @@ static class Pkgdef
 class Program
 {
     static readonly Guid DarkGuid = Guid.Parse("1ded0138-47ce-435e-84ef-9ec1f439b749");
-    static readonly Guid TokyoGuid = Guid.Parse("d6e5755e-3470-4c49-83c0-5eee1c232b4e");
-
     static Theme Load(IEnumerable<string> files, Guid themeGuid)
     {
         var theme = new Theme();
@@ -155,28 +153,20 @@ class Program
 
     static void Main(string[] args)
     {
-        string vsRoot = @"C:\Program Files\Microsoft Visual Studio\18\Professional";
-        string tokyoPkgdef = Environment.ExpandEnvironmentVariables(
-            @"%LOCALAPPDATA%\Microsoft\VisualStudio\18.0_44d0f0f0\Extensions\ssmb3wzv.ed2\Tokyo Night Dark.pkgdef");
-
-        var darkFiles = Directory.EnumerateFiles(vsRoot, "*.pkgdef", SearchOption.AllDirectories)
-            .Where(f => { try { return File.ReadAllText(f).Contains("Themes\\{1ded0138", StringComparison.OrdinalIgnoreCase); } catch { return false; } })
-            .ToList();
-
-        Console.WriteLine($"Dark theme source files: {darkFiles.Count}");
-        var dark = Load(darkFiles, DarkGuid);
-        var tokyo = Load(new[] { tokyoPkgdef }, TokyoGuid);
-
+        var dark = Palette.Load("Dark");
+        var tokyo = Palette.Load("Tokyo");
+        var outDir = Path.GetFullPath("out");
+        var builtPath = Path.Combine(outDir, "TokyoNightDark2026.pkgdef");
         Console.WriteLine($"Dark:  {dark.Categories.Count} categories, {dark.Categories.Values.Sum(c => c.Entries.Count)} entries");
         Console.WriteLine($"Tokyo: {tokyo.Categories.Count} categories, {tokyo.Categories.Values.Sum(c => c.Entries.Count)} entries");
 
         var mode = args.Length > 0 ? args[0] : "analyze";
         if (mode == "analyze") Analyze(dark, tokyo);
-        else if (mode == "build") Build(dark, tokyo, @"C:\code\tokyo-night-vs2026\out");
+        else if (mode == "build") Build(dark, tokyo, outDir);
         else if (mode == "lightbg")
         {
             // list built entries with opaque, light backgrounds (possible light surfaces)
-            var built = Load(new[] { @"C:\code\tokyo-night-vs2026\out\TokyoNightDark2026.pkgdef" }, NewThemeGuid);
+            var built = Load(new[] { builtPath }, NewThemeGuid);
             foreach (var cat in built.Categories.Values.OrderBy(c => c.Name))
                 foreach (var e in cat.Entries.Values.OrderBy(e => e.Name))
                 {
@@ -190,7 +180,7 @@ class Program
         {
             // args[1] = rgb hex like 787c99; prints built entries using that color (any alpha), with dark/tokyo sources
             uint rgb = Convert.ToUInt32(args[1], 16) & 0xFFFFFF;
-            var built = Load(new[] { @"C:\code\tokyo-night-vs2026\out\TokyoNightDark2026.pkgdef" }, NewThemeGuid);
+            var built = Load(new[] { builtPath }, NewThemeGuid);
             foreach (var cat in built.Categories.Values.OrderBy(c => c.Name))
             {
                 dark.Categories.TryGetValue(cat.Guid, out var dcat);
@@ -215,7 +205,7 @@ class Program
                 .Select(m => Guid.Parse(m.Groups[1].Value)).GroupBy(x => x).OrderByDescending(x => x.Count()).First().Key;
             var reference = Load(new[] { args[1] }, g);
             Console.WriteLine($"Reference theme {g}: {reference.Categories.Count} categories, {reference.Categories.Values.Sum(c => c.Entries.Count)} entries");
-            var built = Load(new[] { @"C:\code\tokyo-night-vs2026\out\TokyoNightDark2026.pkgdef" }, NewThemeGuid);
+            var built = Load(new[] { builtPath }, NewThemeGuid);
             foreach (var cat in reference.Categories.Values.OrderBy(c => c.Name))
             {
                 built.Categories.TryGetValue(cat.Guid, out var bcat);
@@ -228,7 +218,7 @@ class Program
         else if (mode == "inspect")
         {
             var rx = new Regex(args[1], RegexOptions.IgnoreCase);
-            var built = Load(new[] { @"C:\code\tokyo-night-vs2026\out\TokyoNightDark2026.pkgdef" }, NewThemeGuid);
+            var built = Load(new[] { builtPath }, NewThemeGuid);
             foreach (var cat in built.Categories.Values.OrderBy(c => c.Name))
             {
                 dark.Categories.TryGetValue(cat.Guid, out var dcat);
@@ -245,7 +235,7 @@ class Program
         }
         else if (mode == "verify")
         {
-            var built = Load(new[] { @"C:\code\tokyo-night-vs2026\out\TokyoNightDark2026.pkgdef" }, NewThemeGuid);
+            var built = Load(new[] { builtPath }, NewThemeGuid);
             Console.WriteLine($"\nVerify: {built.Categories.Count} categories, {built.Categories.Values.Sum(c => c.Entries.Count)} entries parsed back OK");
             Console.WriteLine("\n--- comment entries in built theme ---");
             foreach (var cat in built.Categories.Values.OrderBy(c => c.Name))
@@ -297,7 +287,7 @@ class Program
         [0xffffdba3] = 0xffe0af68, [0xffe9d585] = 0xffe0af68,
     };
 
-    static void Build(Theme dark, Theme tokyo, string outDir)
+    internal static void Build(Theme dark, Theme tokyo, string outDir)
     {
         Directory.CreateDirectory(outDir);
         var learned = LearnMapping(dark, tokyo);
@@ -376,6 +366,7 @@ class Program
 
         string pkgdefPath = Path.Combine(outDir, "TokyoNightDark2026.pkgdef");
         WritePkgdef(result, pkgdefPath);
+        Palette.WriteReference(result, Path.Combine(outDir, "colours.md"));
         BuildVsix(pkgdefPath, Path.Combine(outDir, "TokyoNightDark2026.vsix"));
         Console.WriteLine($"\nWrote {pkgdefPath}");
         Console.WriteLine($"Wrote {Path.Combine(outDir, "TokyoNightDark2026.vsix")}");

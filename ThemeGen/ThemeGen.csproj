@@ -8,4 +8,8 @@
     <InvariantGlobalization>true</InvariantGlobalization>
   </PropertyGroup>
 
+  <ItemGroup>
+    <EmbeddedResource Include="Palettes/*.tsv" />
+    <InternalsVisibleTo Include="ThemeGen.Tests" />
+  </ItemGroup>
 </Project>

@@ -1,0 +1,2960 @@
+[82c13048-cda9-485a-8d48-4081a585bbb9]	Decorative
+BluePrimary	#3595deff	-
+BluePrimaryAlt	#5caae5ff	-
+BlueQuaternary	#3595de66	-
+BlueQuinary	#3595de33	-
+BlueSecondary	#3595decc	-
+BlueSenary	#3595de1f	-
+BlueTertiary	#3595de99	-
+DarkBluePrimary	#4178a3ff	-
+DarkBluePrimaryAlt	#92b5d1ff	-
+DarkBlueQuaternary	#4178a366	-
+DarkBlueQuinary	#4178a333	-
+DarkBlueSecondary	#4178a3cc	-
+DarkBlueSenary	#4178a31f	-
+DarkBlueTertiary	#4178a399	-
+DarkRedPrimary	#ac4f5eff	-
+DarkRedPrimaryAlt	#d69ca5ff	-
+DarkRedQuaternary	#ac4f5e66	-
+DarkRedQuinary	#ac4f5e33	-
+DarkRedSecondary	#ac4f5ecc	-
+DarkRedSenary	#ac4f5e1f	-
+DarkRedTertiary	#ac4f5e99	-
+GrapePrimary	#b55fc1ff	-
+GrapePrimaryAlt	#d9a7e0ff	-
+GrapeQuaternary	#b65fc266	-
+GrapeQuinary	#b65fc233	-
+GrapeSecondary	#b65fc2cc	-
+GrapeSenary	#b65fc21f	-
+GrapeTertiary	#b65fc299	-
+GreenPrimary	#359b35ff	-
+GreenPrimaryAlt	#54b054ff	-
+GreenQuaternary	#359b3566	-
+GreenQuinary	#359b3533	-
+GreenSecondary	#359b35cc	-
+GreenSenary	#359b351f	-
+GreenTertiary	#359b3599	-
+GreyPrimary	#515151ff	-
+GreyPrimaryAlt	#888888ff	-
+GreyQuaternary	#51515166	-
+GreyQuinary	#51515133	-
+GreySecondary	#515151cc	-
+GreySenary	#5151511f	-
+GreyTertiary	#51515199	-
+LavenderPrimary	#9183eeff	-
+LavenderPrimaryAlt	#d2ccf8ff	-
+LavenderQuaternary	#9183ee66	-
+LavenderQuinary	#9183ee33	-
+LavenderSecondary	#9183eecc	-
+LavenderSenary	#9183ee1f	-
+LavenderTertiary	#9183ee99	-
+LightBluePrimary	#65ade5ff	-
+LightBluePrimaryAlt	#83bdebff	-
+LightBlueQuaternary	#65aee666	-
+LightBlueQuinary	#65aee633	-
+LightBlueSecondary	#65aee6cc	-
+LightBlueSenary	#65aee61f	-
+LightBlueTertiary	#65aee699	-
+NeutralPrimary	#ccccccff	-
+NeutralPrimaryAlt	#808080ff	-
+NeutralQuaternary	#c3c3c366	-
+NeutralQuinary	#c3c3c333	-
+NeutralSecondary	#c3c3c3cc	-
+NeutralSenary	#c3c3c31f	-
+NeutralSeptenary	#ffffff85	-
+NeutralTertiary	#c3c3c399	-
+OrangePrimary	#f98845ff	-
+OrangePrimaryAlt	#faa06bff	-
+OrangeQuaternary	#f9884566	-
+OrangeQuinary	#f9884533	-
+OrangeSecondary	#f98845cc	-
+OrangeSenary	#f988451f	-
+OrangeTertiary	#f9884599	-
+PinkPrimary	#e750b0ff	-
+PinkPrimaryAlt	#ea66baff	-
+PinkQuaternary	#e750b066	-
+PinkQuinary	#e750b033	-
+PinkSecondary	#e750b0cc	-
+PinkSenary	#e750b01f	-
+PinkTertiary	#e750b099	-
+PurplePrimary	#9470bdff	-
+PurplePrimaryAlt	#c6b1deff	-
+PurpleQuaternary	#9470bd66	-
+PurpleQuinary	#9470bd33	-
+PurpleSecondary	#9470bdcc	-
+PurpleSenary	#9470bd1f	-
+PurpleTertiary	#9470bd99	-
+RedPrimary	#d33f4cff	-
+RedPrimaryAlt	#dc626dff	-
+RedQuaternary	#d33f4c66	-
+RedQuinary	#d33f4c33	-
+RedSecondary	#d33f4ccc	-
+RedSenary	#d33f4c1f	-
+RedTertiary	#d33f4c99	-
+TealPrimary	#2aa0a4ff	-
+TealPrimaryAlt	#4cb4b7ff	-
+TealQuaternary	#2aa0a466	-
+TealQuinary	#2aa0a433	-
+TealSecondary	#2aa0a4cc	-
+TealSenary	#2aa0a41f	-
+TealTertiary	#2aa0a499	-
+YellowPrimary	#efb839ff	-
+YellowPrimaryAlt	#f2c661ff	-
+YellowQuaternary	#efb93966	-
+YellowQuinary	#efb93933	-
+YellowSecondary	#efb939cc	-
+YellowSenary	#efb9391f	-
+YellowTertiary	#efb93999	-
+[00ccee86-3140-4e06-a65a-a92665a40d6f]	FSharpInteractive
+Plain Text	#282828ff	#f1f1f1ff
+Selected Text	#3399ffff	t2:00170000
+[2aa714ae-53be-4393-84e0-dc95b57a1891]	WebClient Diagnostic Tools
+Plain Text	#2d2d30ff	#f1f1f1ff
+Console Input Text	#2d2d30ff	#569cd6ff
+Console Output Text	#2d2d30ff	#f1f1f1ff
+Console Info Text	#2d2d30ff	#9cdcfeff
+Console Error Text	#2d2d30ff	#ff6666ff
+Console Warning Text	#2d2d30ff	#fefcc8ff
+[58e96763-1d3b-4e05-b6ba-ff7115fd0b7b]	Text Editor Text Manager Items
+Plain Text	#1e1e1eff	#dcdcdcff
+Selected Text	#3399ffff	t5:00000000
+Inactive Selected Text	#565656ff	t5:00000000
+Indicator Margin	#1e1e1eff	t5:00000000
+Visible Whitespace	#ffffffff	#144852ff
+outlining.chevron.expanded	#1e1e1eff	#dcdcdcff
+outlining.chevron.collapsed	#1e1e1eff	#dcdcdcff
+[5c48b2cb-0366-4fbf-9786-0bb37e945687]	Find Results
+Plain Text	#282828ff	#f1f1f1ff
+Selected Text	#3399ffff	t2:00170000
+Current List Location	#3399ffff	#ffffffff
+Inactive Selected Text	#3f3f46ff	t2:00170000
+outlining.collapsehintadornment	#232323ff	#d7dde8ff
+outlining.verticalrule	-	#5b5b5bff
+outlining.chevron.expanded	#252526ff	#f1f1f1ff
+outlining.chevron.collapsed	#252526ff	#f1f1f1ff
+[6bb65c5a-2f31-4bde-9f48-8a38dc0c63e7]	Immediate Window
+Plain Text	#282828ff	#f1f1f1ff
+Selected Text	#3399ffff	t2:00170000
+Inactive Selected Text	#3f3f46ff	t2:00170000
+[75a05685-00a8-4ded-bae5-e7a50bfa929a]	Text Editor MEF Items
+brace pair level one	-	#ffd700ff
+brace pair level two	-	#da70d6ff
+brace pair level three	-	#179fffff
+mismatched brace	-	#dc626dff
+OverviewMarginScrollButtons	#3e3e42ff	#999999ff
+OverviewMarginScrollButtonsMouseOver	#3e3e42ff	#1c97eaff
+OverviewMarginScrollButtonsMouseDown	#3e3e42ff	#007accff
+hinted suggestion	t5:00000000	#a5a5a5ff
+Method	t5:00000000	#dcdcaaff
+Markup Attribute	t5:00000000	#92caf4ff
+Markup Attribute Value	t5:00000000	#c8c8c8ff
+Markup Node	t5:00000000	#569cd6ff
+Type	t5:00000000	#4ec9b0ff
+C/C++ User Keywords	t5:00000000	#569cd6ff
+CodeReview.SelectedComment.AnchorPoint	#0b618cff	#3daad3ff
+CodeReview.UnselectedComment.AnchorPoint	#0b618cff	#66c3e6ff
+MarkerFormatDefinition/HighlightedReference	#0e4583ff	#adc0d3ff
+MarkerFormatDefinition/FindHighlight	#773800ff	#000000ff
+MarkerFormatDefinition/ScopeHighlight	#0f202dff	-
+Comment	t5:00000000	#57a64aff
+Excluded Code	t5:00000000	#9b9b9bff
+Identifier	t5:00000000	t5:00000000
+Keyword	t5:00000000	#569cd6ff
+Preprocessor Keyword	t5:00000000	#9b9b9bff
+Operator	t5:00000000	#b4b4b4ff
+Literal	t5:00000000	#dadadaff
+String	t5:00000000	#d69d85ff
+Number	t5:00000000	#b5cea8ff
+SymbolDefinitionClassificationFormat	t5:00000000	#5f95faff
+SymbolReferenceClassificationFormat	t5:00000000	#7ca5a0ff
+BidirectionalTextControlCharacter	#2e2e2eff	#c24b4bff
+CurrentLineActiveFormat	#565656ff	#565656ff
+deltadiff.remove.line	#2d0000ff	-
+deltadiff.add.line	#15352cff	-
+deltadiff.remove.word	#3c0000ff	#ff6666ff
+deltadiff.add.word	#265e4dff	#76923cff
+deltadiff.overview.color	#252925ff	#424042ff
+outlining.collapsehintadornment	#232323ff	#d7dde8ff
+outlining.verticalrule	-	#5b5b5bff
+outlining.chevron.expanded	#1e1e1eff	#dcdcdcff
+outlining.chevron.collapsed	#1e1e1eff	#dcdcdcff
+syntax error	t5:00000000	#fc3e36ff
+compiler error	t5:00000000	#9bd1e1ff
+other error	t5:00000000	#ca79ecff
+compiler warning	t5:00000000	#95db7dff
+information	t5:00000000	#55aaffff
+urlformat	t5:00000000	#569cd6ff
+NavigableSymbolFormat	t5:00000000	#569cd6ff
+Track Changes before save	#d0b132ff	t5:00000000
+Track Changes after save	#55b155ff	t5:00000000
+Track reverted changes	#3595deff	t5:00000000
+Visible Whitespace	t2:00010000	#144852ff
+Word Wrap Glyph	t2:00010000	#007accff
+Selected Text	#004377ff	t5:00000000
+Inactive Selected Text	#383838ff	t5:00000000
+Matched Selected Text	#3d3d3dff	t5:00000000
+MarkerFormatDefinition/SelectedTextInScrollBar	#b2b2b2ff	-
+Line Number	t5:00000000	#8a8a8aff
+Selected Line Number	t5:00000000	#e0e0e0ff
+mergeEditor.AcceptedLine	#215d4aff	#ffffffff
+mergeEditor.AcceptedSimilarLine	#163f32ff	#ffffffff
+mergeEditor.ConflictLine	#853d34ff	#ffffffff
+mergeEditor.ConflictMismatchLine	#5e2a23ff	#ffffffff
+mergeEditor.NotAcceptedLine	#181c18ff	#ffffffff
+mergeEditor.DeletedNegativeSpace	#b1ce77ff	#ffffffff
+mergeEditor.ConflictNegativeSpace	#df2424ff	#ffffffff
+mergeEditor.NegativeSpace	#d2d2d2ff	#ffffffff
+mergeEditor.MarginIndicator	#cececeff	#ffffffff
+mergeEditor.ConflictMarginIndicator	#df2020ff	#ffffffff
+mergeEditor.SelectionBox	#94cbf7ff	#ffffffff
+mergeEditor.WordDiffBoxAccepted	#256c56ff	#00000099
+mergeEditor.WordDiffBoxConflict	#9f4a3fff	#00000099
+XmlDocAttributeClassificationFormat	t5:00000000	#92caf4ff
+XmlDocCommentClassificationFormat	t5:00000000	#57a64aff
+XmlDocTagClassificationFormat	t5:00000000	#57a64aff
+XmlDelimiterClassificationFormat	t5:00000000	#85bb82ff
+XmlCommentClassificationFormat	t5:00000000	#57a64aff
+XmlNameClassificationFormat	t5:00000000	#569cd6ff
+XmlAttributeNameClassificationFormat	t5:00000000	#92caf4ff
+XmlCDataSectionClassificationFormat	t5:00000000	#e9d585ff
+XmlProcessingInstructionClassificationFormat	t5:00000000	#aeaeaeff
+XmlAttributeValueClassificationFormat	t5:00000000	#c8c8c8ff
+XmlAttributeQuotesClassificationFormat	t5:00000000	#c8c8c8ff
+XmlTextClassificationFormat	t5:00000000	#c8c8c8ff
+XmlEmbeddedExpressionClassificationFormat	#ede0d1ff	#717171ff
+VBUserTypeClassificationFormat	t5:00000000	#4ec9b0ff
+VBExcludedCodeClassificationFormat	t5:00000000	#9b9b9bff
+XML Doc Comment	t5:00000000	#57a64aff
+XML Doc Tag	t5:00000000	#57a64aff
+CSS Keyword	t5:00000000	#569cd6ff
+CSS Comment	t5:00000000	#57a64aff
+CSS Selector	t5:00000000	#d7ba7dff
+CSS Property Name	t5:00000000	#9cdcfeff
+CSS Property Value	t5:00000000	#c8c8c8ff
+CSS String Value	t5:00000000	#d69d85ff
+HTML Attribute Name	t5:00000000	#9cdcfeff
+HTML Attribute Value	t5:00000000	#c8c8c8ff
+HTML Comment	t5:00000000	#57a64aff
+HTML Element Name	t5:00000000	#569cd6ff
+HTML Entity	t5:00000000	#00a0a0ff
+HTML Operator	t5:00000000	#b4b4b4ff
+HTML Server-Side Script	#ffffb3ff	#000000ff
+HTML Tag Delimiter	t5:00000000	#808080ff
+VBScript Keyword	t2:00010000	#c8c8c8ff
+VBScript Comment	t2:00010000	#57a64aff
+VBScript Operator	t2:00010000	#b4b4b4ff
+VBScript Number	t2:00010000	#b5cea8ff
+VBScript String	t2:00010000	#d69d85ff
+VBScript Identifier	t2:00010000	#ffffffff
+VBScript Function Block Start	t2:00010000	#c8c8c8ff
+Razor Code	#505050ff	-
+RegularExpressionClassificationFormat	t2:00010000	#9a5334ff
+FileLineClassificationFormat	t5:00000000	#d85050ff
+InstructionLineClassificationFormat	t5:00000000	#9b9b9bff
+SourceLineClassificationFormat	t5:00000000	#fcfcfcff
+SymbolLineClassificationFormat	t5:00000000	#5f95faff
+CodeAnalysisCurrentStatementSelection	#501e00ff	#ff0000ff
+CodeAnalysisWarningSelection	#825000ff	#825000ff
+CodeAnalysisKeyEventSelection	#6e5000ff	#6e5000ff
+CodeAnalysisLineTraceSelection	#333333ff	#333333ff
+OverviewMarginCollapsedRegion	#dcdcdcff	-
+OverviewMarginBackground	#3e3e42ff	-
+OverviewMarginVisible	#000000ff	#686868ff
+OverviewMarginCaret	-	#dcdcdcff
+MarkerFormatDefinition/BookmarkInScrollBar	#c0c4c0ff	-
+MarkerFormatDefinition/BreakpointInScrollBar	#903840ff	-
+Peek Background	#001f33ff	-
+Peek Focused Border	-	#007accff
+Peek Background Unfocused	#252525ff	-
+Peek Label Text	-	#f1f1f1ff
+StickyScroll Background	#001f33ff	-
+Block Structure Adornments	#424242ff	-
+Suggestion Margin	#1e1e1eff	-
+Peek Highlighted Text	#193476ff	-
+Peek Highlighted Text Unfocused	#454545ff	-
+LightBulb Action Display Text Suffix	-	#838383ff
+MarkerFormatDefinition/HighlightedDefinition	#48830eff	#c0d3adff
+Roslyn - Interactive Window Error Output	t5:00000000	#d85050ff
+Roslyn - Interactive Window Output	t5:00000000	#dcdcdcff
+RenameTrackingTag	t5:00000000	#ffffffff
+Edit and Continue	t5:00000000	#ca79ecff
+RoslynActiveStatementTag	#5a5a5aff	t2:00020000
+MarkerFormatDefinition/HighlightedWrittenReference	#0e4583ff	#adc0d3ff
+brace matching	#0e4583ff	t5:00000000
+Stale Code	t5:00000000	#9b9b9bff
+RoslynRenameFixupTag	-	#008a00ff
+RoslynRenameFieldBackgroundAndBorderTag	-	#1e1e1eff
+string - escape character	-	#ffd68fff
+RoslynPreviewWarningTag	-	#ffff00ff
+Tracepoint - Mapped (Enabled)	t5:00000000	#d7ba7dff
+Tracepoint (Disabled)	t5:00000000	#ea7e85ff
+Tracepoint - Dependent (Disabled)	t5:00000000	#ea7e85ff
+Tracepoint - Mapped (Error)	t5:00000000	#ea7e85ff
+Breakpoint - Advanced (Enabled)	#8c2f2fff	#ffffffff
+Tracepoint (Error)	t5:00000000	#d85050ff
+Tracepoint - Dependent (Error)	t5:00000000	#d85050ff
+Tracepoint - Mapped (Warning)	t5:00000000	#95db7dff
+Tracepoint - Advanced (Disabled)	t5:00000000	#d85050ff
+Tracepoint - Advanced (Warning)	t5:00000000	#95db7dff
+Tracepoint - Mapped (Disabled)	t5:00000000	#d85050ff
+Tracepoint (Enabled)	t5:00000000	#d7ba7dff
+Tracepoint - Dependent (Enabled)	t5:00000000	#d7ba7dff
+Breakpoint - Advanced (Warning)	#8c2f2fff	#ffffffff
+Breakpoint - Mapped (Warning)	#8c2f2fff	#ffffffff
+Breakpoint - Mapped (Error)	#8c2f2fff	#ffdba3ff
+Breakpoint - Advanced (Error)	#8c2f2fff	#ffdba3ff
+Current Statement	#eff284ff	#000000ff
+Current Statement (new context)	#d7ba7cff	#000000ff
+Breakpoint (Disabled)	t5:00000000	#aeaeaeff
+Breakpoint - Temporary (Disabled)	t5:00000000	#aeaeaeff
+Breakpoint - Dependent (Disabled)	t5:00000000	#aeaeaeff
+Breakpoint (Error)	#8c2f2fff	#ffdba3ff
+Breakpoint - Temporary (Error)	#8c2f2fff	#ffdba3ff
+Breakpoint - Dependent (Error)	#8c2f2fff	#ffdba3ff
+Tracepoint - Advanced (Error)	t5:00000000	#ea7e5fff
+Breakpoint (Warning)	#8c2f2fff	#ffffffff
+Breakpoint - Temporary (Warning)	#8c2f2fff	#ffffffff
+Breakpoint - Dependent (Warning)	#8c2f2fff	#ffffffff
+Breakpoint - Selected	t5:00000000	#888888ff
+Breakpoint (Enabled)	#8c2f2fff	#ffffffff
+Breakpoint - Temporary (Enabled)	#8c2f2fff	#ffffffff
+Breakpoint - Dependent (Enabled)	#8c2f2fff	#ffffffff
+Call Return	#7ca5a0ff	#000000ff
+Call Return (historical mode)	#d69d85ff	#000000ff
+Current Statement (historical mode)	#b5cea8ff	#000000ff
+Tracepoint - Advanced (Enabled)	t5:00000000	#eff284ff
+Breakpoint - Mapped (Enabled)	#8c2f2fff	#ffffffff
+Tracepoint (Warning)	t5:00000000	#95db7dff
+Tracepoint - Dependent (Warning)	t5:00000000	#95db7dff
+Expression Hover Highlight	#ffe162ff	#010000ff
+Test Summary - Default	-	#fafafaff
+Test Summary - Header	-	#fafafaff
+Test Summary - Label	-	#fafafaff
+Test Summary - Stack	-	#ff707bff
+Test Summary - No Source	-	#fafafaff
+Test Summary - Diagnostic	-	#ff707bff
+MarkerFormatDefinition/CommentHighlight	#004377ff	-
+MarkerFormatDefinition/CommentMark	#3d3d3dff	-
+preprocessor text	-	#dcdcdcff
+punctuation	-	#dcdcdcff
+string - verbatim	-	#d69d85ff
+keyword - control	-	#d8a0dfff
+operator - overloaded	-	#dcdcaaff
+class name	-	#4ec9b0ff
+delegate name	-	#4ec9b0ff
+enum name	-	#b8d7a3ff
+interface name	-	#b8d7a3ff
+module name	-	#4ec9b0ff
+struct name	-	#86c691ff
+type parameter name	-	#b8d7a3ff
+local name	-	#9cdcfeff
+parameter name	-	#9cdcfeff
+method name	-	#dcdcaaff
+extension method name	-	#dcdcaaff
+inline hints	#3e3e3eff	#a9a8a7ff
+inline diagnostics - syntax error	#fc3e36ff	#dcdcdcff
+inline diagnostics - compiler warning	#95bd7dff	#dcdcdcff
+inline diagnostics - Edit and Continue	#800080ff	#dcdcdcff
+xml doc comment - attribute name	-	#c8c8c8ff
+xml doc comment - attribute quotes	-	#c8c8c8ff
+xml doc comment - attribute value	-	#c8c8c8ff
+xml doc comment - cdata section	-	#e9d585ff
+xml doc comment - comment	-	#608b4eff
+xml doc comment - delimiter	-	#608b4eff
+xml doc comment - entity reference	-	#608b4eff
+xml doc comment - name	-	#608b4eff
+xml doc comment - processing instruction	-	#608b4eff
+xml doc comment - text	-	#608b4eff
+regex - comment	-	#57a64aff
+regex - character class	-	#2eabfeff
+regex - anchor	-	#f979aeff
+regex - quantifier	-	#f979aeff
+regex - grouping	-	#05c3baff
+regex - alternation	-	#05c3baff
+regex - text	-	#d69d85ff
+regex - self escaped character	-	#d69d85ff
+regex - other escape	-	#ffd68fff
+xml literal - attribute name	-	#c8c8c8ff
+xml literal - attribute quotes	-	#92caf4ff
+xml literal - attribute value	-	#c8c8c8ff
+xml literal - cdata section	-	#e9d585ff
+xml literal - comment	-	#608b4eff
+xml literal - delimiter	-	#89bb82ff
+xml literal - embedded expression	#ede0d1ff	#717171ff
+xml literal - entity reference	-	#92caf4ff
+xml literal - name	-	#569cd6ff
+xml literal - processing instruction	-	#aeaeaeff
+xml literal - text	-	#c8c8c8ff
+roslyn test code	#505050ff	-
+roslyn test code markdown	-	#ff01c1ff
+axml - attribute name	-	#92caf4ff
+axml - attribute quotes	-	#808080ff
+axml - attribute value	-	#569cd6ff
+axml - cdata section	-	#c0d088ff
+axml - comment	-	#57a64aff
+axml - delimiter	-	#808080ff
+axml - entity reference	-	#468cc6ff
+axml - name	-	#ffffffff
+axml - processing instruction	-	#c8c8c8ff
+axml - text	-	#abababff
+axml - resource url	-	#bba08cff
+RazorCode	#505050ff	-
+RazorTagHelperAttribute	-	#009696ff
+RazorTagHelperElement	-	#009696ff
+RazorDirectiveAttribute	-	#a699e6ff
+RazorComponentElement	-	#009696ff
+RazorComponentAttribute	-	#009696ff
+RazorDirective	-	#a699e6ff
+RazorTransition	-	#a699e6ff
+HtmlClientTemplateValueFormatDefinition	-	#ff00ffff
+JSON Property Name	-	#d7ba7dff
+Knockout Region	#4b4b4bff	-
+LessCssVariableDeclarationClassificationFormat	-	#c563bdff
+LessCssVariableReferenceFormat	-	#c563bdff
+LessCssNamespaceReferenceFormat	-	#7dbad7ff
+LessCssMixinDeclarationFormat	-	#7dbad7ff
+LessCssMixinReferenceFormat	-	#7dbad7ff
+LessCssKeywordFormat	-	#d69c56ff
+ScssKeywordFormat	-	#d69c56ff
+ScssMixinDeclarationFormat	-	#7dbad7ff
+ScssMixinReferenceFormat	-	#7dbad7ff
+ScssVariableDeclarationClassificationFormat	-	#c563bdff
+ScssVariableReferenceFormat	-	#c563bdff
+[9973efdf-317d-431c-8bc1-5e88cbfd4f7f]	Output Window
+Plain Text	#282828ff	#f1f1f1ff
+Selected Text	#3399ffff	t2:00170000
+Current List Location	#3399ffff	#ffffffff
+Inactive Selected Text	#3f3f46ff	t2:00170000
+urlformat	#282828ff	#569cd6ff
+OutputHeading	-	#007accff
+OutputError	-	#e51400ff
+OutputVerbose	-	#b7b9c5ff
+inlay hints type	#3e3e3eff	#a9a8a7ff
+inlay hints parameter	#3e3e3eff	#a9a8a7ff
+[b36b0228-dbad-4db0-b9c7-2ad3e572010f]	Folder Difference
+Different content	#ffffffff	#e51400ff
+Identical content	#ffffffff	#000000ff
+Source Only	#ffffffff	#000000ff
+Target Only	#ffffffff	#000000ff
+Not Downloaded	#ffffffff	#999999ff
+Even Row Items	#ffffffff	#000000ff
+Odd Row Items	#ffffffff	#000000ff
+[e0187991-b458-4f7e-8ca9-42c9a573b56c]	Text Editor Language Service Items
+Keyword	t5:00000000	#569cd6ff
+Comment	t5:00000000	#57a64aff
+Identifier	t5:00000000	t5:00000000
+String	t5:00000000	#d69d85ff
+Number	t5:00000000	#b5cea8ff
+Operator	t5:00000000	#b4b4b4ff
+Excluded Code	t5:00000000	#9b9b9bff
+Preprocessor Keyword	t5:00000000	#9b9b9bff
+User Types	t2:00010000	#4ec9b0ff
+XML Doc Attribute	t5:00000000	#c8c8c8ff
+XML CData Section	t5:00000000	#e9d585ff
+XML Comment	t5:00000000	#57a64aff
+String(C# @ Verbatim)	t5:00000000	#d69d85ff
+User Types(Value types)	t5:00000000	#4ec9b0ff
+User Types(Interfaces)	t5:00000000	#b8d7a3ff
+User Types(Delegates)	t5:00000000	#4ec9b0ff
+User Types(Enums)	t5:00000000	#b8d7a3ff
+User Types(Type parameters)	t5:00000000	#b8d7a3ff
+Memory Changed	t5:00000000	#d85050ff
+Memory Address	t5:00000000	#9b9b9bff
+Memory Unreadable	#ede0d1ff	t2:00020000
+Register Data Changed	t5:00000000	#d85050ff
+Register NAT	t5:00000000	#8f8f8fff
+Text	t5:00000000	#dadadaff
+SQL Stored Procedure	t5:00000000	#b3725bff
+SQL System Table	t5:00000000	#b9e873ff
+SQL System Function	t5:00000000	#c975d5ff
+SQL Operator	t5:00000000	#818181ff
+SQL String	t5:00000000	#cb4141ff
+SQLCMD Command	#484848ff	#c8c8c8ff
+Error	t5:00000000	#d85050ff
+XAML Text	t5:00000000	#abababff
+XAML Keyword	t5:00000000	#569cd6ff
+XAML Delimiter	t5:00000000	#808080ff
+XAML Comment	t5:00000000	#57a64aff
+XAML Name	t5:00000000	#e6e6e6ff
+XAML Attribute	t5:00000000	#92caf4ff
+XAML CData Section	t5:00000000	#c0d088ff
+XAML Processing Instruction	t5:00000000	#bba08cff
+XAML Attribute Value	t5:00000000	#569cd6ff
+XAML Attribute Quotes	t5:00000000	#808080ff
+XAML Markup Extension Class	t5:00000000	#bba08cff
+XAML Markup Extension Parameter Name	t5:00000000	#d7ba7dff
+XAML Markup Extension Parameter Value	t5:00000000	#b1b1b1ff
+XML Text	t5:00000000	#c8c8c8ff
+XML Keyword	t5:00000000	#569cd6ff
+XML Delimiter	t5:00000000	#808080ff
+XML Name	t5:00000000	#569cd6ff
+XML Attribute	t5:00000000	#92caf4ff
+XML Processing Instruction	t5:00000000	#c8c8c8ff
+XML Attribute Value	t5:00000000	#c8c8c8ff
+XML Attribute Quotes	t5:00000000	#808080ff
+XSLT Keyword	t5:00000000	#569cd6ff
+[ee1be240-4e81-4beb-8eea-54322b6b1bf5]	Command Window
+Plain Text	#282828ff	#f1f1f1ff
+Selected Text	#3399ffff	t2:00170000
+Inactive Selected Text	#3f3f46ff	t2:00170000
+[f9d6bce6-c669-41db-8ee7-dd953828685b]	Package Manager Console
+Plain Text	#282828ff	#f1f1f1ff
+Selected Text	#3399ffff	t2:00170000
+[ff349800-ea43-46c1-8c98-878e78f46501]	Text Editor Text Marker Items
+Read-Only Region	#5a5a5aff	t2:00020000
+Task List Shortcut	#92caf4ff	t2:00020000
+Bookmark	#7e6551ff	t5:00000000
+compiler error	t5:00000000	#9bd1e1ff
+syntax error	t5:00000000	#fc3e36ff
+hinted suggestion	t5:00000000	#a5a5a5ff
+other error	t5:00000000	#ca79ecff
+Current List Location	#3399ffff	#ffffffff
+compiler warning	t5:00000000	#95db7dff
+information	t5:00000000	#55aaffff
+Code Snippet Field	#5b5b5bff	t5:00000000
+Code Snippet Field (Selected)	#462100ff	t2:00000000
+Smart Tag	t5:00000000	#d7ba7dff
+Track Changes before save	#d0b132ff	t5:00000000
+Track Changes after save	#55b155ff	t5:00000000
+Brace Matching (Rectangle)	#0e4583ff	t5:00000000
+Definition Window Background	#1e1e1eff	t2:00020000
+Definition Window Current Match	t5:00000000	#d7ba7dff
+Warning Lines Path	#b5cea8ff	#21444eff
+Refactoring Background	#1e1e1eff	t2:00020000
+Code Snippet Dependent Field	t5:00000000	#b6613dff
+Refactoring Current Field	#507470ff	t2:00000000
+Refactoring Dependent Field	t5:00000000	#9b9b9bff
+Sampling Hot Line 3	#ede0d1ff	#000000ff
+Sampling Hot Line 5	#d85050ff	#000000ff
+Visual Basic Read Only Marker	#7e6551ff	t5:00000000
+Sampling Hot Line 4	#bba08cff	#000000ff
+Sampling Hot Line 2	#d7ba7dff	#000000ff
+Sampling Hot Line 1	#9b9b9bff	#000000ff
+Coverage Touched Area	#9bd1e1ff	#000000ff
+Coverage Not Touched Area	#ede0d1ff	#000000ff
+Coverage Partially Touched Area	#b4b6cbff	#000000ff
+Error Message	t5:00000000	#d85050ff
+[a7ee6bee-d0aa-4b2f-ad9d-748276a725f6]	Autos
+ChangedText	t5:00000000	#f7a1a1ff
+[8259aced-490a-41b3-a0fb-64c842ccdc80]	Locals
+ChangedText	t5:00000000	#f7a1a1ff
+[358463d0-d084-400f-997e-a34fc570bc72]	Watch
+ChangedText	t5:00000000	#f7a1a1ff
+[7a4c6cc9-8404-4b95-af88-f11b657c7268]	Performance Tips
+Selected Text	t5:00000000	#0097fbff
+[a9a5637f-b2a8-422e-8fb5-dfb4625f0111]	Editor Tooltip
+Plain Text	#424245ff	#f1f1f1ff
+[587d0421-e473-4032-b214-9359f3b7bc80]	SQL Results - Text
+Plain Text	#2d2d30ff	#f1f1f1ff
+[6202ff3e-488e-4ead-92cb-be089659f8d7]	SQL Results - Grid
+Header Row	#282828ff	#f1f1f1ff
+Selected Cell	#3399ffff	#ffffffff
+Inactive Selected Cell	#3f3f46ff	#f1f1f1ff
+Null Value Cell	#2d2d30ff	#656565ff
+Grid Cell	#2d2d30ff	#f1f1f1ff
+[fc88969a-cbed-4940-8f48-142a503e2381]	CodeSense
+IndicatorText	t5:00000000	#999999ff
+IndicatorTextHovered	t5:00000000	#0097fbff
+IndicatorTextDisabled	t5:00000000	#999999ff
+IndicatorSeparator	t5:00000000	#999999ff
+IndicatorTextSelected	t5:00000000	#f1f1f1ff
+[656339d7-0e39-43e2-98aa-becc3f87ffa5]	EditorOverride
+PopupBackground	#2e2e2eff	-
+PopupBorder	#424242ff	-
+PopupHyperlink	#83beebff	-
+PopupSelectedBackground	#424242ff	-
+PopupSelectedText	#fafafaff	-
+PopupShadow	#0000004d	-
+PopupSubtleText	#a1a1a1ff	-
+PopupText	#fafafaff	-
+[73708ded-2d56-4aad-b8eb-73b20d3f4bff]	Shell
+AccentFillAlt	#d2ccf8ff	-
+AccentFillDefault	#9184eeff	-
+AccentFillDisabled	#ffffff28	-
+AccentFillSecondary	#9184eee5	-
+AccentFillSelectedTextBackground	#005fb7ff	-
+AccentFillSelectedTextBackgroundSubtle	#60cdff66	-
+AccentFillSenary	#9184ee1f	-
+AccentFillTertiary	#9184eecc	-
+AccentTextFillDisabled	#ffffff5d	-
+AccentTextFillPrimary	#d2ccf8ff	-
+AccentTextFillSecondary	#d2ccf8ff	-
+AccentTextFillTertiary	#a79cf1ff	-
+CardBackgroundFillDefault	#ffffff0d	-
+CardBackgroundFillSecondary	#ffffff08	-
+CardBackgroundFillTertiary	#ffffff12	-
+CardStrokeDefault	#0000001a	-
+CardStrokeDefaultSolid	#1c1c1cff	-
+CardStrokeDefaultSolidAlt	#0a0a0aff	-
+ControlAltFillDisabled	#ffffff00	-
+ControlAltFillQuaternary	#ffffff12	-
+ControlAltFillSecondary	#0000001a	-
+ControlAltFillTertiary	#ffffff0b	-
+ControlAltFillTransparent	#ffffff00	-
+ControlFillActiveInput	#1e1e1eb2	-
+ControlFillDefault	#ffffff0f	-
+ControlFillDisabled	#ffffff0b	-
+ControlFillQuaternary	#ffffff0f	-
+ControlFillSecondary	#ffffff15	-
+ControlFillTertiary	#ffffff08	-
+ControlFillTransparent	#ffffff00	-
+ControlOnImageFillDefault	#1c1c1cb2	-
+ControlOnImageFillDisabled	#1e1e1e00	-
+ControlOnImageFillSecondary	#1a1a1aff	-
+ControlOnImageFillTertiary	#131313ff	-
+ControlSolidFillDefault	#454545ff	-
+ControlStrokeDefault	#ffffff12	-
+ControlStrokeForStrongFillWhenOnImage	#0000006b	-
+ControlStrokeOnAccentDefault	#ffffff14	-
+ControlStrokeOnAccentDisabled	#00000033	-
+ControlStrokeOnAccentSecondary	#00000024	-
+ControlStrokeOnAccentTertiary	#00000037	-
+ControlStrokeSecondary	#ffffff12	-
+ControlStrokeTransparent	#ffffff00	-
+ControlStrongFillDefault	#ffffff8b	-
+ControlStrongFillDisabled	#ffffff3f	-
+ControlStrongStrokeDefault	#ffffff9a	-
+ControlStrongStrokeDisabled	#ffffff28	-
+DividerStrokeDefault	#ffffff15	-
+FocusStrokeInner	#000000b2	-
+FocusStrokeOuter	#ffffffff	-
+HyperlinkFillDisabled	#ffffff5d	-
+HyperlinkFillPrimary	#99ebffff	-
+HyperlinkFillSecondary	#60cdffff	-
+HyperlinkFillTertiary	#60cdffe6	-
+LayerFillAlt	#ffffff0e	-
+LayerFillDefault	#3a3a3a4d	-
+ShadowFlyout	#00000042	-
+SmokeFillDefault	#0000004d	-
+SmokeFillInverse	#1c1c1cb2	-
+SolidBackgroundFillBase	#202020ff	-
+SolidBackgroundFillBaseAlt	#0a0a0aff	-
+SolidBackgroundFillQuaternary	#2c2c2cff	-
+SolidBackgroundFillQuinary	#333333ff	-
+SolidBackgroundFillSecondary	#1c1c1cff	-
+SolidBackgroundFillSenary	#373737ff	-
+SolidBackgroundFillTertiary	#282828ff	-
+SubtleFillDisabled	#ffffff00	-
+SubtleFillSecondary	#ffffff0f	-
+SubtleFillTertiary	#ffffff0b	-
+SubtleFillTransparent	#ffffff00	-
+SurfaceBackgroundFillDefault	#2c2c2cff	-
+SurfaceStrokeDefault	#75757566	-
+SurfaceStrokeFlyout	#00000033	-
+SystemFillAttention	#60cdffff	-
+SystemFillAttentionBackground	#ffffff08	-
+SystemFillCaution	#fce100ff	-
+SystemFillCautionBackground	#433519ff	-
+SystemFillCritical	#ff99a4ff	-
+SystemFillCriticalBackground	#442726ff	-
+SystemFillNeutral	#ffffff8b	-
+SystemFillNeutralBackground	#ffffff08	-
+SystemFillSolidAttentionBackground	#2e2e2eff	-
+SystemFillSolidNeutral	#8a8a8aff	-
+SystemFillSolidNeutralBackground	#2e2e2eff	-
+SystemFillSuccess	#6ccb5fff	-
+SystemFillSuccessBackground	#393d1bff	-
+TextFillDisabled	#ffffff5d	-
+TextFillPrimary	#ffffffff	-
+TextFillSecondary	#ffffffc8	-
+TextFillTertiary	#ffffff8b	-
+TextOnAccentFillDisabled	#00000080	-
+TextOnAccentFillPrimary	#000000ff	-
+TextOnAccentFillSecondary	#00000080	-
+TextOnAccentFillSelectedText	#ffffffff	-
+[5af241b7-5627-4d12-bfb1-2b67d11127d7]	ShellInternal
+CaptionControlCloseFillPrimary	#c42b1cff	-
+CaptionControlCloseFillSecondary	#c42b1ce6	-
+CaptionControlCloseTextFillPrimary	#ffffffff	-
+CaptionControlCloseTextFillSecondary	#ffffffb3	-
+EnvironmentBackground	#1c1c1cff	-
+EnvironmentBadge	#ffffff0f	-
+EnvironmentBody	#1c1c1cff	-
+EnvironmentBodyText	#ffffffff	-
+EnvironmentBorder	#9184eeff	-
+EnvironmentBorderInactive	#454545ff	-
+EnvironmentHeader	#282828ff	-
+EnvironmentHeaderInactive	#282828ff	-
+EnvironmentIndicator	#75757566	-
+EnvironmentLayeredBackground	#3a3a3a4d	-
+EnvironmentLayeredBorder	#00000080	-
+EnvironmentLogo	#9184eeff	-
+EnvironmentTab	#282828ff	-
+EnvironmentTabInactive	#282828ff	-
+StatusBarBackgroundFillBuilding	#3f3682ff	-
+StatusBarBackgroundFillDebugging	#7a2101ff	-
+StatusBarBackgroundFillRest	#0000004d	-
+StatusBarBackgroundFillSolutionLoading	#003b6aff	-
+StatusBarControlFillSecondary	#ffffff20	-
+StatusBarTextFillBuilding	#ffffffff	-
+StatusBarTextFillDebugging	#ffffffff	-
+StatusBarTextFillDisabled	#ffffff5d	-
+StatusBarTextFillRest	#ffffffff	-
+StatusBarTextFillSolutionLoading	#ffffffff	-
+[c8887ac6-3c60-4209-9d69-8f4c12a60044]	ACDCOverview
+Body	#1f1f1fff	#fafafaff
+Chevron	-	#fafafaff
+ContentSectionHeader	-	#d6d6d6ff
+ContentSectionHeaderBorder	-	#3d3d3dff
+H1	-	#9183eeff
+Hyperlink	-	#83beebff
+HyperlinkActive	-	#83beebff
+HyperlinkHover	-	#fafafaff
+NumberedListItem	#a79cf1ff	#1f1f1fff
+NumberedListItemActive	#403582ff	#fafafaff
+NumberedListItemActiveBorder	#7160e8ff	-
+NumberedListItemHover	#333333ff	-
+NumberedListItemHoverBorder	-	#333333ff
+[92d153ee-57d7-431f-a739-0931ca3f7f70]	Cider
+AnimationRecordingIndication	#ff99a4ff	-
+AnimationRecordingOff	#2e2e2eff	#fafafaff
+AnimationRecordingOn	#2e2e2eff	#fafafaff
+ArtboardBackground	#1a1a1aff	#fafafaff
+ArtboardBackgroundAlternate	#ffffffff	#000000ff
+ArtboardBackgroundDefault	#1a1a1aff	#fafafaff
+ArtboardButton	#1f1f1fff	-
+ArtboardDistance	#1f1f1fff	#d6d6d6ff
+ArtboardDistanceSelected	#1a1a1aff	#d6d6d6ff
+ArtboardElement	#1f1f1fff	#d6d6d6ff
+ArtboardGuide	#9ad39aff	-
+ArtboardSecondaryBackground	#1a1a1aff	-
+ArtboardSecondaryBackgroundAlternate	#ffffffff	-
+ArtboardSecondaryBackgroundDefault	#1a1a1aff	-
+ArtboardTick	#333333ff	-
+ArtboardWindow	#424242ff	#fafafaff
+ArtboardWindowBorder	#000000ff	-
+BreadcrumbBar	#1f1f1fff	-
+BreadcrumbButton	#1f1f1fff	#fafafaff
+BreadcrumbButtonInactive	-	#fafafaff
+BreadcrumbButtonInactiveBorder	#00000000	-
+BreadcrumbButtonOnHover	#666666ff	#fafafaff
+BreadcrumbButtonSelected	#1a1a1aff	#fafafaff
+BreadcrumbButtonSelectedOnHover	#1a1a1aff	#fafafaff
+BrushGradientStopInnerBorder	#707070ff	-
+BrushGradientStopOuterBorder	#000000ff	-
+CategoryTree	#1f1f1fff	-
+ComboBox	#383838ff	#fafafaff
+ComboBoxBorder	#424242ff	-
+ComboBoxButton	#00000000	#fafafaff
+ComboBoxButtonBorder	#424242ff	-
+ComboBoxButtonMouseOver	#00000000	#fafafaff
+ComboBoxButtonMouseOverBorder	#00000000	-
+ComboBoxButtonPressed	#3d3d3dff	#fafafaff
+ComboBoxButtonPressedBorder	#999999ff	-
+ComboBoxDisabled	#333333ff	#5c5c5cff
+ComboBoxDisabledBorder	#3d3d3dff	-
+ComboBoxMouseOver	#3d3d3dff	#fafafaff
+ComboBoxMouseOverBorder	#707070ff	-
+ComboBoxPopUp	#2e2e2eff	-
+ComboBoxPopUpBorder	#424242ff	-
+Command	#1f1f1fff	#fafafaff
+CommandBorder	#424242ff	-
+CommandDisabled	#333333ff	#5c5c5cff
+CommandDisabledBorder	#3d3d3dff	-
+CommandMouseOver	#3d3d3dff	#fafafaff
+CommandMouseOverBorder	#707070ff	-
+CommandPressed	#403582ff	#fafafaff
+CommandPressedBorder	#7160e8ff	-
+ControlBorder	#424242ff	-
+Databinding	#e0cfa2ff	-
+Dialog	#2e2e2eff	#fafafaff
+DialogBorder	#424242ff	-
+DialogExpanderGlyph	#1f1f1fff	-
+DialogExpanderGlyphMouseOver	#d6d6d6ff	-
+DialogExpanderSelectedItemActiveGlyph	#1f1f1fff	-
+DialogSearchControlButtonDisabledGlyph	#808080ff	-
+DialogSearchControlClearGlyph	#d6d6d6ff	-
+DialogSearchControlSearchGlyph	#d6d6d6ff	-
+DimmedText	#d6d6d6ff	-
+DisabledOverlay	#ffffff22	-
+EasingFunction	#999999ff	-
+FloatingMenu	#242424ff	#fafafaff
+FloatingMenuBorder	#424242ff	-
+FloatingMenuMouseOver	#1a1a1aff	#fafafaff
+Glyph	#d6d6d6ff	-
+GlyphMouseOver	#d6d6d6ff	-
+GridSplitter	#2e2e2eff	-
+HueSelectionGlyph	#000000ff	-
+Hyperlink	#83beebff	-
+HyperlinkDisabled	#666666ff	-
+HyperlinkMouseOver	#83beebff	-
+IconButton	#1f1f1fff	#fafafaff
+IconButtonMouseOver	#666666ff	#fafafaff
+IconButtonPressed	#666666ff	#fafafaff
+Inheritance	#403582ff	-
+Input	#1f1f1fff	#fafafaff
+InputBorder	#424242ff	-
+InputDisabled	#333333ff	#5c5c5cff
+InputDisabledBorder	#3d3d3dff	-
+InputMouseOver	#1a1a1aff	#fafafaff
+InputMouseOverBorder	#707070ff	-
+InteractiveIcon	#1f1f1fff	#fafafaff
+InteractiveIconMouseOver	#424242ff	#fafafaff
+ListBackground	#1f1f1fff	-
+ListBorder	#424242ff	-
+ListHeader	#1f1f1fff	#fafafaff
+ListItem	#1f1f1fff	#fafafaff
+ListItemBorder	#707070ff	-
+ListItemDisabled	#333333ff	#5c5c5cff
+ListItemDisabledBorder	#3d3d3dff	-
+ListItemMouseOver	#333333ff	#fafafaff
+ListItemMouseOverBorder	#707070ff	-
+ListItemSearchResult	#e0cfa2ff	#1f1f1fff
+ListItemSearchResultBorder	#e0cfa2ff	-
+ListItemSearchResultDisabled	#808080ff	-
+ListItemSecondary	#666666ff	#fafafaff
+ListItemSecondaryOnHover	#4d4d4dff	#fafafaff
+ListItemSecondarySelected	#666666ff	#fafafaff
+ListItemSelected	#403582ff	#fafafaff
+ListItemSelectedBorder	#7160e8ff	-
+ListItemTier1	#424242ff	#fafafaff
+ListItemTier1Border	#424242ff	-
+ListItemTier2	#333333ff	#fafafaff
+ListItemTier2Border	#424242ff	-
+ListItemTier3	#2e2e2eff	#fafafaff
+ListItemTier3Border	#424242ff	-
+LivePropertyExplorerResourceReference	#063c06ff	-
+LiveValue	#7160e8ff	-
+Menu	#1a1a1aff	#fafafaff
+MenuBorder	#424242ff	-
+MenuSeparator	#3d3d3dff	-
+PropertyDotBorder	#707070ff	-
+PropertyValueBorder	#707070ff	-
+PropertyValueLocal	#ffffffff	-
+ResourceLink	#9ad39aff	-
+SecondaryBackground	#1f1f1fff	-
+SplitBar	#2e2e2eff	-
+SplitBarTab	#333333ff	#fafafaff
+SplitBarTabSelected	#424242ff	#fafafaff
+StatePinnedActiveGroupBorder	#e0cfa2ff	-
+StatePinnedWithin	#ffffffff	-
+StructureViewActiveContainer	#e0cfa2ff	-
+StructureViewChildSelected	#d6d6d6ff	-
+StructureViewDropTargetSplit	#7160e8ff	-
+StructureViewInsertionContainer	#7160e8ff	-
+Style	#7160e8ff	-
+StylePaneRuleScopeAdorner	#9ad39a28	-
+TabBackground	#1a1a1aff	-
+TabBorder	#1a1a1aff	-
+TabItem	#1f1f1fff	#fafafaff
+TabItemBorder	#1f1f1fff	-
+TabItemDisabled	#333333ff	#5c5c5cff
+TabItemDisabledBorder	#3d3d3dff	-
+TabItemMouseOver	#333333ff	#fafafaff
+TabItemMouseOverBorder	#707070ff	-
+TabItemSelected	#1a1a1aff	#fafafaff
+TabItemSelectedBorder	#1a1a1aff	-
+TimelineDivider	#3d3d3dff	-
+TimelineDurationBarChild	#999999ff	-
+TimelineDurationBarFillMode	#d6d6d633	-
+TimelineDurationBarFillModeStripePattern	#4d4d4dff	-
+TimelineDurationBarGripper	#d6d6d6ff	-
+TimelineDurationBarIteration	#9183ee4c	-
+TimelineDurationBarIterationDivider	#9183eeb2	-
+TimelineDurationBarIterationLabel	#403582ff	#fafafaff
+TimelineDurationBarKeyframeGripper	#7160e8ff	-
+TimelineDurationBarLiveIteration	#9183ee4c	-
+TimelineDurationBarLiveIterationDivider	#9183eeb2	-
+TimelineDurationBarLiveIterationLabel	#403582ff	#fafafaff
+TimelineDurationBarParent	#d6d6d6ff	-
+TimelineDurationBarSelector	#d6d6d6ff	-
+TimelineDurationKeyframe	#9183eeb2	-
+TimelineDurationLiveKeyframe	#7160e8ff	-
+TimelineElementXamlBackground	#1f1f1fff	-
+TimelineKeyframe	#ffffffff	-
+TimelineKeyframeBorder	#424242ff	-
+TimelineKeyframeSelected	#7160e8ff	-
+TimelineKeyframeSelectedBorder	#1f1f1fff	-
+TimelineLabel	#999999ff	-
+TimelinePlayHead	#e0cfa2ff	-
+TimelinePropertyXamlBackground	#2e2e2eff	-
+TimelineXamlForeground	#ffffffff	-
+Toggle	#1f1f1fff	#fafafaff
+ToggleBorder	#1f1f1fff	-
+ToggleDisabled	#333333ff	#5c5c5cff
+ToggleDisabledBorder	#3d3d3dff	-
+ToggleMouseOver	#3d3d3dff	#fafafaff
+ToggleMouseOverBorder	#707070ff	-
+ToggleOuterBorder	#424242ff	-
+ToggleSelected	#1f1f1fff	#fafafaff
+ToggleSelectedBorder	#7160e8ff	-
+Toolbar	#2e2e2eff	-
+ToolbarAsset	#4d4d4dff	-
+ToolbarWatermark	#1f1f1fff	#d6d6d6ff
+ToolWindow	#1f1f1fff	#fafafaff
+ToolWindowGroup	#1f1f1fff	#fafafaff
+ToolWindowGroupBottomBorder	#707070ff	-
+ToolWindowGroupDisabled	#333333ff	#5c5c5cff
+ToolWindowGroupSecondary	#1f1f1fff	#fafafaff
+ToolWindowShelf	#2e2e2eff	-
+TransitionKeyframeClip	#403582ff	-
+TransitionSliderDisabled	#333333ff	-
+UnparsedValue	#ff99a4ff	-
+[bbadd5c0-3c00-4c56-aae8-92cd1d1f516b]	CodeAnalysis
+RenameError	-	#ff99a4ff
+RenameResolvableConflict	-	#9ad39aff
+[c01072a1-a915-4abf-89b7-e2f9e8ec4c7f]	CommonControls
+Button	#3d3d3dff	#fafafaff
+ButtonBorder	#3d3d3dff	-
+ButtonBorderDefault	#403582ff	-
+ButtonBorderDisabled	#3d3d3dff	-
+ButtonBorderFocused	#999999ff	-
+ButtonBorderHover	#4d4d4dff	-
+ButtonBorderPressed	#333333ff	-
+ButtonDefault	#403582ff	#fafafaff
+ButtonDisabled	#333333ff	#5c5c5cff
+ButtonFocused	#333333ff	#fafafaff
+ButtonHover	#4d4d4dff	#fafafaff
+ButtonPressed	#333333ff	#fafafaff
+CheckBoxBackground	#00000000	-
+CheckBoxBackgroundDisabled	#00000000	-
+CheckBoxBackgroundFocused	#00000000	-
+CheckBoxBackgroundHover	#333333ff	-
+CheckBoxBackgroundPressed	#333333ff	-
+CheckBoxBorder	#707070ff	-
+CheckBoxBorderDisabled	#808080ff	-
+CheckBoxBorderFocused	#999999ff	-
+CheckBoxBorderHover	#707070ff	-
+CheckBoxBorderPressed	#999999ff	-
+CheckBoxGlyph	#d6d6d6ff	-
+CheckBoxGlyphDisabled	#808080ff	-
+CheckBoxGlyphFocused	#d6d6d6ff	-
+CheckBoxGlyphHover	#d6d6d6ff	-
+CheckBoxGlyphPressed	#d6d6d6ff	-
+CheckBoxText	#fafafaff	-
+CheckBoxTextDisabled	#5c5c5cff	-
+CheckBoxTextFocused	#fafafaff	-
+CheckBoxTextHover	#fafafaff	-
+CheckBoxTextPressed	#fafafaff	-
+ComboBoxBackground	#383838ff	-
+ComboBoxBackgroundDisabled	#3d3d3dff	-
+ComboBoxBackgroundFocused	#1f1f1fff	-
+ComboBoxBackgroundHover	#3d3d3dff	-
+ComboBoxBackgroundPressed	#1f1f1fff	-
+ComboBoxBorder	#424242ff	-
+ComboBoxBorderDisabled	#3d3d3dff	-
+ComboBoxBorderFocused	#999999ff	-
+ComboBoxBorderHover	#424242ff	-
+ComboBoxBorderPressed	#999999ff	-
+ComboBoxGlyph	#d6d6d6ff	-
+ComboBoxGlyphBackground	#00000000	-
+ComboBoxGlyphBackgroundDisabled	#00000000	-
+ComboBoxGlyphBackgroundFocused	#00000000	-
+ComboBoxGlyphBackgroundHover	#00000000	-
+ComboBoxGlyphBackgroundPressed	#00000000	-
+ComboBoxGlyphDisabled	#808080ff	-
+ComboBoxGlyphFocused	#d6d6d6ff	-
+ComboBoxGlyphHover	#d6d6d6ff	-
+ComboBoxGlyphPressed	#d6d6d6ff	-
+ComboBoxListBackground	#2e2e2eff	-
+ComboBoxListBackgroundShadow	#0000004d	-
+ComboBoxListBorder	#424242ff	-
+ComboBoxListItemBackgroundHover	#3d3d3dff	-
+ComboBoxListItemBorderHover	#808080ff	-
+ComboBoxListItemText	#fafafaff	-
+ComboBoxListItemTextDisabled	#adadadff	-
+ComboBoxListItemTextHover	#fafafaff	-
+ComboBoxSelection	#006cbeff	-
+ComboBoxSeparator	#00000000	-
+ComboBoxSeparatorDisabled	#00000000	-
+ComboBoxSeparatorFocused	#00000000	-
+ComboBoxSeparatorHover	#00000000	-
+ComboBoxSeparatorPressed	#00000000	-
+ComboBoxText	#fafafaff	-
+ComboBoxTextDisabled	#5c5c5cff	-
+ComboBoxTextFocused	#fafafaff	-
+ComboBoxTextHover	#fafafaff	-
+ComboBoxTextInputSelection	#006cbeff	-
+ComboBoxTextPressed	#fafafaff	-
+FocusVisual	#1f1f1fff	#fafafaff
+InnerTabActiveBackground	#1f1f1fff	-
+InnerTabActiveBorder	#999999ff	-
+InnerTabActiveText	#fafafaff	-
+InnerTabInactiveBackground	#1f1f1fff	-
+InnerTabInactiveBorder	#3d3d3dff	-
+InnerTabInactiveHoverBackground	#1f1f1fff	-
+InnerTabInactiveHoverBorder	#999999ff	-
+InnerTabInactiveHoverText	#fafafaff	-
+InnerTabInactiveText	#b2b2b2ff	-
+TextBoxBackground	#383838ff	-
+TextBoxBackgroundDisabled	#333333ff	-
+TextBoxBackgroundFocused	#1f1f1fff	-
+TextBoxBorder	#424242ff	-
+TextBoxBorderDisabled	#3d3d3dff	-
+TextBoxBorderFocused	#999999ff	-
+TextBoxText	#fafafaff	-
+TextBoxTextDisabled	#5c5c5cff	-
+TextBoxTextFocused	#fafafaff	-
+TextBoxWatermark	#d6d6d6ff	-
+[72eb4027-f4ae-4b6c-9cc2-dfd5b49d9415]	CommonDocument
+Caption	#2e2e2eff	#fafafaff
+Container	#1a1a1aff	#fafafaff
+Divider	#3d3d3dff	-
+GridHeadingBackground	#00000000	-
+GridHeadingHoverBackground	#00000000	-
+GridHeadingHoverText	#fafafaff	-
+GridHeadingText	#d6d6d6ff	-
+GridLine	#4d4d4dff	-
+HeaderText	#fafafaff	-
+Hyperlink	#83beebff	-
+HyperlinkDisabled	#666666ff	-
+HyperlinkHover	#fafafaff	-
+HyperlinkPressed	#fafafaff	-
+InnerTabActiveBackground	#ffffff00	-
+InnerTabActiveBorder	#ffffff00	-
+InnerTabActiveIndicator	#7160e8ff	-
+InnerTabActiveText	#fafafaff	-
+InnerTabBackground	#ffffff00	-
+InnerTabBackgroundDisabled	#ffffff00	-
+InnerTabBackgroundFocused	#ffffff00	-
+InnerTabBackgroundHover	#ffffff00	-
+InnerTabBackgroundPressed	#ffffff00	-
+InnerTabBorder	#ffffff00	-
+InnerTabBorderDisabled	#3d3d3dff	-
+InnerTabBorderFocused	#ffffff00	-
+InnerTabBorderHover	#ffffff00	-
+InnerTabBorderPressed	#ffffff00	-
+InnerTabInactiveBackground	#ffffff00	-
+InnerTabInactiveBorder	#ffffff00	-
+InnerTabInactiveHoverBackground	#ffffff00	-
+InnerTabInactiveHoverBorder	#ffffff00	-
+InnerTabInactiveHoverText	#fafafaff	-
+InnerTabInactiveText	#d6d6d6ff	-
+InnerTabInactiveTextDisabled	#5c5c5cff	-
+InnerTabSelectedBackground	#ffffff00	-
+InnerTabSelectedBorder	#ffffff00	-
+InnerTabSelectedIndicator	#7160e8ff	-
+InnerTabSelectedText	#fafafaff	-
+InnerTabText	#fafafaff	-
+InnerTabTextDisabled	#5c5c5cff	-
+InnerTabTextFocused	#fafafaff	-
+InnerTabTextHover	#fafafaff	-
+InnerTabTextPressed	#fafafaff	-
+ListItemBackground	#00000000	-
+ListItemBackgroundFocused	#333333ff	-
+ListItemBackgroundHover	#333333ff	-
+ListItemBackgroundPressed	#666666ff	-
+ListItemBackgroundSelected	#666666ff	-
+ListItemBackgroundUnfocused	#00000000	-
+ListItemBorder	#00000000	-
+ListItemBorderFocused	#7160e8ff	-
+ListItemBorderHover	#7160e8ff	-
+ListItemBorderPressed	#7160e8ff	-
+ListItemBorderSelected	#7160e8ff	-
+ListItemBorderUnfocused	#00000000	-
+ListItemGlyph	#d6d6d6ff	-
+ListItemGlyphDisabled	#808080ff	-
+ListItemGlyphFocused	#d6d6d6ff	-
+ListItemGlyphHover	#d6d6d6ff	-
+ListItemGlyphPressed	#d6d6d6ff	-
+ListItemText	#fafafaff	-
+ListItemTextDisabled	#5c5c5cff	-
+ListItemTextFocused	#fafafaff	-
+ListItemTextHover	#fafafaff	-
+ListItemTextPressed	#fafafaff	-
+ListItemTextSelected	#fafafaff	-
+ListItemTextUnfocused	#fafafaff	-
+Page	#333333ff	#fafafaff
+PageBackground	#1f1f1fff	-
+StatusBannerError	#442726ff	#fafafaff
+StatusBannerErrorBorder	-	#ff99a4ff
+StatusBannerInfo	#2e2e2eff	#fafafaff
+StatusBannerInfoBorder	-	#60cdffff
+StatusBannerProgress	#2e2e2eff	#fafafaff
+StatusBannerProgressBorder	-	#60cdffff
+StatusBannerSuccess	#393d1bff	#fafafaff
+StatusBannerSuccessBorder	-	#6ccb5fff
+StatusBannerWarning	#433519ff	#fafafaff
+StatusBannerWarningBorder	-	#fce100ff
+SupportText	#dadadaff	-
+TileViewBackground	#00000000	-
+TileViewBackgroundFocused	#3d3d3dff	-
+TileViewBackgroundHover	#3d3d3dff	-
+TileViewBackgroundPressed	#666666ff	-
+TileViewBackgroundSelected	#666666ff	-
+TileViewBackgroundUnfocused	#00000000	-
+TileViewBorder	#00000000	-
+TileViewBorderFocused	#3d3d3dff	-
+TileViewBorderHover	#3d3d3dff	-
+TileViewBorderPressed	#7160e8ff	-
+TileViewBorderSelected	#7160e8ff	-
+TileViewBorderUnfocused	#00000000	-
+TileViewText	#fafafaff	-
+TileViewTextDisabled	#5c5c5cff	-
+TileViewTextFocused	#fafafaff	-
+TileViewTextHover	#fafafaff	-
+TileViewTextPressed	#fafafaff	-
+TileViewTextSelected	#fafafaff	-
+TileViewTextUnfocused	#fafafaff	-
+TitleText	#9183eeff	-
+[0c37665d-8581-4451-8394-6f4d5abd88b1]	DecorativeMPF
+RedPrimary	#d7494eff	-
+RedPrimaryAlt	#dc626dff	-
+RedSecondary	#d7494ecc	-
+RedTertiary	#d7494e99	-
+RedQuaternary	#d7494e66	-
+RedQuinary	#d7494e33	-
+RedSenary	#d7494e1f	-
+OrangePrimary	#f98745ff	-
+OrangePrimaryAlt	#faa06bff	-
+OrangeSecondary	#f98745cc	-
+OrangeTertiary	#f9874599	-
+OrangeQuaternary	#f9874566	-
+OrangeQuinary	#f9874533	-
+OrangeSenary	#f987451f	-
+YellowPrimary	#efb939ff	-
+YellowPrimaryAlt	#f2c661ff	-
+YellowSecondary	#efb939cc	-
+YellowTertiary	#efb93999	-
+YellowQuaternary	#efb93966	-
+YellowQuinary	#efb93933	-
+YellowSenary	#efb9391f	-
+GreenPrimary	#81b537ff	-
+GreenPrimaryAlt	#90be4cff	-
+GreenSecondary	#81b537cc	-
+GreenTertiary	#81b53799	-
+GreenQuaternary	#81b53766	-
+GreenQuinary	#81b53733	-
+GreenSenary	#81b5371f	-
+TealPrimary	#2aa0a4ff	-
+TealPrimaryAlt	#4cb4b7ff	-
+TealSecondary	#2aa0a4cc	-
+TealTertiary	#2aa0a499	-
+TealQuaternary	#2aa0a466	-
+TealQuinary	#2aa0a433	-
+TealSenary	#2aa0a41f	-
+LightBluePrimary	#65aee6ff	-
+LightBluePrimaryAlt	#83bdebff	-
+LightBlueSecondary	#65aee6cc	-
+LightBlueTertiary	#65aee699	-
+LightBlueQuaternary	#65aee666	-
+LightBlueQuinary	#65aee633	-
+LightBlueSenary	#65aee61f	-
+BluePrimary	#3595deff	-
+BluePrimaryAlt	#5caae5ff	-
+BlueSecondary	#3595decc	-
+BlueTertiary	#3595de99	-
+BlueQuaternary	#3595de66	-
+BlueQuinary	#3595de33	-
+BlueSenary	#3595de1f	-
+DarkBluePrimary	#1a86d9ff	-
+DarkBluePrimaryAlt	#3595deff	-
+DarkBlueSecondary	#1a86d9cc	-
+DarkBlueTertiary	#1a86d999	-
+DarkBlueQuaternary	#1a86d966	-
+DarkBlueQuinary	#1a86d933	-
+DarkBlueSenary	#1a86d91f	-
+LightPurplePrimary	#9183eeff	-
+LightPurplePrimaryAlt	#a79cf1ff	-
+LightPurpleSecondary	#9183eecc	-
+LightPurpleTertiary	#9183ee99	-
+LightPurpleQuaternary	#9183ee66	-
+LightPurpleQuinary	#9183ee33	-
+LightPurpleSenary	#9183ee1f	-
+PurplePrimary	#8171ebff	-
+PurplePrimaryAlt	#9184eeff	-
+PurpleSecondary	#8171ebcc	-
+PurpleTertiary	#8171eb99	-
+PurpleQuaternary	#8171eb66	-
+PurpleQuinary	#8171eb33	-
+PurpleSenary	#8171eb1f	-
+GrapePrimary	#b65fc2ff	-
+GrapePrimaryAlt	#d9a7e0ff	-
+GrapeSecondary	#b65fc2cc	-
+GrapeTertiary	#b65fc299	-
+GrapeQuaternary	#b65fc266	-
+GrapeQuinary	#b65fc233	-
+GrapeSenary	#b65fc21f	-
+GreyPrimary	#515151ff	-
+GreyPrimaryAlt	#888888ff	-
+GreySecondary	#515151cc	-
+GreyTertiary	#51515199	-
+GreyQuaternary	#51515166	-
+GreyQuinary	#51515133	-
+GreySenary	#5151511f	-
+NeutralPrimary	#c3c3c3ff	-
+NeutralSecondary	#c3c3c3cc	-
+NeutralTertiary	#c3c3c399	-
+NeutralQuaternary	#c3c3c366	-
+NeutralQuinary	#c3c3c333	-
+NeutralSenary	#c3c3c31f	-
+NeutralSeptenary	#ffffff85	-
+[6f4c1845-5111-4f31-b204-47cb6a466ee8]	Diagnostics
+AdvancedListItem	#1a1a1aff	#fafafaff
+AdvancedListItemHover	#333333ff	#fafafaff
+AdvancedListItemLink	#83beebff	-
+AdvancedListItemLinkHover	#ffffffff	-
+AdvancedListItemLinkSelected	#ffffffff	-
+AdvancedListItemSelected	#333333ff	#fafafaff
+ButtonBackgroundDisabled	#333333ff	-
+ButtonBorderDisabled	#3d3d3dff	-
+ButtonTextDisabled	#5c5c5cff	-
+ControlContent	#2e2e2eff	#fafafaff
+ControlHeader	#4d4d4dff	#fafafaff
+ControlSelectedItem	#333333ff	#fafafaff
+Divider	#3d3d3dff	-
+TargetBackground	#4d4d4dff	-
+TargetBackgroundHover	#9183eeff	-
+TargetBackgroundPressed	#9183eeff	-
+TargetBorder	#707070ff	-
+TargetBorderHover	#7160e8ff	-
+TargetBorderPressed	#7160e8ff	-
+TargetHoverText	#fafafaff	-
+ToolBackground	#4d4d4dff	-
+ToolBackgroundHover	#4d4d4dff	-
+ToolBorder	#707070ff	-
+ToolBorderHover	#7160e8ff	-
+ToolWindowSplitBarBackground	#424242ff	-
+[624ed9c3-bdfd-41fa-96c3-7c824ea32e3d]	Environment
+AccentBorder	#3d3d3dff	-
+AccentDark	#424242ff	-
+AccentLight	#1f1f1fff	-
+AccentMedium	#2e2e2eff	-
+AccentPale	#2e2e2eff	-
+AccessKeyToolTip	#999999ff	#000000ff
+AccessKeyToolTipBorder	#707070ff	-
+AccessKeyToolTipDisabled	#333333ff	#5c5c5cff
+AccessKeyToolTipDisabledBorder	#3d3d3dff	-
+ActiveBorder	#707070ff	-
+ActiveCaption	#1f1f1fff	-
+AppWorkspace	#2e2e2eff	-
+AutoHideResizeGrip	#666666ff	-
+AutoHideResizeGripDisabled	#666666ff	-
+AutoHideTabBackgroundBegin	#00000000	-
+AutoHideTabBackgroundEnd	#00000000	-
+AutoHideTabBorder	#383838ff	-
+AutoHideTabMouseOverBackgroundBegin	#00000000	-
+AutoHideTabMouseOverBackgroundEnd	#00000000	-
+AutoHideTabMouseOverBorder	#7160e8ff	-
+AutoHideTabMouseOverText	#fafafaff	-
+AutoHideTabText	#b2b2b2ff	-
+Background	#1f1f1fff	-
+BrandedUIBackground	#1f1f1fff	-
+BrandedUIBorder	#3d3d3dff	-
+BrandedUIFill	#1f1f1fff	-
+BrandedUIText	#fafafaff	-
+BrandedUITitle	#fafafaff	-
+ButtonFace	#1f1f1fff	-
+ButtonHighlight	#1f1f1fff	-
+ButtonShadow	#00000000	-
+ButtonText	#fafafaff	-
+CaptionText	#fafafaff	-
+ClassDesignerClassCompartment	#e0cfa2ff	-
+ClassDesignerClassHeaderBackground	#e0cfa2ff	-
+ClassDesignerCommentBorder	#707070ff	-
+ClassDesignerCommentShapeBackground	#e0cfa2ff	-
+ClassDesignerCommentText	#000000ff	-
+ClassDesignerCompartmentSeparator	#d6d6d6ff	-
+ClassDesignerConnectionRouteBorder	#707070ff	-
+ClassDesignerDefaultConnection	#999999ff	-
+ClassDesignerDefaultShapeBackground	#fafafaff	-
+ClassDesignerDefaultShapeBorder	#666666ff	-
+ClassDesignerDefaultShapeSubtitle	#000000ff	-
+ClassDesignerDefaultShapeText	#000000ff	-
+ClassDesignerDefaultShapeTitle	#000000ff	-
+ClassDesignerDefaultShapeTitleBackground	#fafafaff	-
+ClassDesignerDelegateCompartment	#fafafaff	-
+ClassDesignerDelegateHeader	#f1bbbdff	-
+ClassDesignerDiagramBackground	#1f1f1fff	-
+ClassDesignerEmphasisBorder	#424242ff	-
+ClassDesignerEnumHeader	#a6e8edff	-
+ClassDesignerFieldAssociation	#9ad39aff	-
+ClassDesignerGradientEnd	#fafafaff	-
+ClassDesignerInheritance	#999999ff	-
+ClassDesignerInterfaceCompartment	#9ad39aff	-
+ClassDesignerInterfaceHeader	#9ad39aff	-
+ClassDesignerLasso	#999999ff	-
+ClassDesignerLollipop	#83beebff	-
+ClassDesignerPrimaryGrabHandle	#83beebff	-
+ClassDesignerPrimaryLineGrabHandle	#83beebff	-
+ClassDesignerPropertyAssociation	#df8f64ff	-
+ClassDesignerReferencedAssemblyBorder	#004377ff	-
+ClassDesignerResizingShapeBorder	#707070ff	-
+ClassDesignerSecondaryLineGrabHandle	#fafafaff	-
+ClassDesignerShapeBorder	#424242ff	-
+ClassDesignerShapeShadow	#00000000	-
+ClassDesignerTempConnection	#999999ff	-
+ClassDesignerTypedef	#d6d6d6ff	-
+ClassDesignerTypedefHeader	#a6e8edff	-
+ClassDesignerUnresolvedText	#c42b1cff	-
+ClassDesignerVBModuleCompartment	#e0cfa2ff	-
+ClassDesignerVBModuleHeader	#e0cfa2ff	-
+ComboBoxBackground	#383838ff	-
+ComboBoxBorder	#424242ff	-
+ComboBoxButtonMouseDownBackground	#00000000	-
+ComboBoxButtonMouseDownSeparator	#00000000	-
+ComboBoxButtonMouseOverBackground	#00000000	-
+ComboBoxButtonMouseOverSeparator	#00000000	-
+ComboBoxDisabledBackground	#333333ff	-
+ComboBoxDisabledBorder	#3d3d3dff	-
+ComboBoxDisabledGlyph	#808080ff	-
+ComboBoxDisabledText	#5c5c5cff	-
+ComboBoxFocusBox	#999999ff	-
+ComboBoxFocusedBackground	#1f1f1fff	-
+ComboBoxFocusedBorder	#999999ff	-
+ComboBoxFocusedButtonBackground	#00000000	-
+ComboBoxFocusedButtonSeparator	#00000000	-
+ComboBoxFocusedGlyph	#d6d6d6ff	-
+ComboBoxFocusedText	#fafafaff	-
+ComboBoxGlyph	#d6d6d6ff	-
+ComboBoxItemMouseOverBackground	#3d3d3dff	-
+ComboBoxItemMouseOverBorder	#707070ff	-
+ComboBoxItemMouseOverText	#fafafaff	-
+ComboBoxItemText	#fafafaff	-
+ComboBoxItemTextInactive	#fafafaff	-
+ComboBoxMouseDownBackground	#1f1f1fff	-
+ComboBoxMouseDownBorder	#707070ff	-
+ComboBoxMouseDownGlyph	#d6d6d6ff	-
+ComboBoxMouseDownText	#fafafaff	-
+ComboBoxMouseOverBackgroundBegin	#3d3d3dff	-
+ComboBoxMouseOverBackgroundEnd	#3d3d3dff	-
+ComboBoxMouseOverBackgroundMiddle1	#3d3d3dff	-
+ComboBoxMouseOverBackgroundMiddle2	#3d3d3dff	-
+ComboBoxMouseOverBorder	#808080ff	-
+ComboBoxMouseOverGlyph	#d6d6d6ff	-
+ComboBoxMouseOverText	#fafafaff	-
+ComboBoxPopupBackgroundBegin	#2e2e2eff	-
+ComboBoxPopupBackgroundEnd	#2e2e2eff	-
+ComboBoxPopupBorder	#424242ff	-
+ComboBoxSelection	#006cbeff	-
+ComboBoxText	#fafafaff	-
+CommandBarBorder	#707070ff	-
+CommandBarCheckBox	#d6d6d6ff	-
+CommandBarCheckBoxDisabled	#808080ff	-
+CommandBarCheckBoxMouseOver	#d6d6d6ff	-
+CommandBarDragHandle	#666666ff	-
+CommandBarDragHandleShadow	#00000000	-
+CommandBarFrameControlHover	#3d3d3dff	-
+CommandBarGradientBegin	#1f1f1fff	-
+CommandBarGradientEnd	#1f1f1fff	-
+CommandBarGradientMiddle	#1f1f1fff	-
+CommandBarHover	#333333ff	-
+CommandBarHoverOverSelected	#333333ff	-
+CommandBarHoverOverSelectedIcon	#333333ff	-
+CommandBarHoverOverSelectedIconBorder	#707070ff	-
+CommandBarMenuBackgroundGradientBegin	#2e2e2eff	-
+CommandBarMenuBackgroundGradientEnd	#2e2e2eff	-
+CommandBarMenuBorder	#424242ff	-
+CommandBarMenuGlyph	#d6d6d6ff	-
+CommandBarMenuGroupHeaderLinkText	#83beebff	-
+CommandBarMenuGroupHeaderLinkTextHover	#fafafaff	-
+CommandBarMenuIconBackground	#2e2e2eff	-
+CommandBarMenuItemMouseOver	#3d3d3dff	#fafafaff
+CommandBarMenuItemMouseOverBorder	#707070ff	-
+CommandBarMenuLinkText	#83beebff	-
+CommandBarMenuLinkTextHover	#fafafaff	-
+CommandBarMenuMouseDownGlyph	#d6d6d6ff	-
+CommandBarMenuMouseOverGlyph	#d6d6d6ff	-
+CommandBarMenuMouseOverSeparator	#3d3d3dff	-
+CommandBarMenuMouseOverSubmenuGlyph	#d6d6d6ff	-
+CommandBarMenuScrollGlyph	#d6d6d6ff	-
+CommandBarMenuSeparator	#3d3d3dff	-
+CommandBarMenuSubmenuGlyph	#d6d6d6ff	-
+CommandBarMenuSubmenuGlyphHover	#d6d6d6ff	-
+CommandBarMenuWatermarkLinkText	#83beebff	-
+CommandBarMenuWatermarkLinkTextHover	#fafafaff	-
+CommandBarMenuWatermarkText	#d6d6d6ff	-
+CommandBarMenuWatermarkTextHover	#fafafaff	-
+CommandBarMouseDownBackgroundBegin	#2e2e2eff	-
+CommandBarMouseDownBackgroundEnd	#2e2e2eff	-
+CommandBarMouseDownBackgroundMiddle	#2e2e2eff	-
+CommandBarMouseDownBorder	#7160e8ff	-
+CommandBarMouseOverBackgroundBegin	#3d3d3dff	-
+CommandBarMouseOverBackgroundEnd	#3d3d3dff	-
+CommandBarMouseOverBackgroundMiddle1	#3d3d3dff	-
+CommandBarMouseOverBackgroundMiddle2	#3d3d3dff	-
+CommandBarMouseOverUnfocused	#3d3d3dff	-
+CommandBarOptionsBackground	#00000000	-
+CommandBarOptionsGlyph	#d6d6d6ff	-
+CommandBarOptionsMouseDownBackgroundBegin	#2e2e2eff	-
+CommandBarOptionsMouseDownBackgroundEnd	#2e2e2eff	-
+CommandBarOptionsMouseDownBackgroundMiddle	#2e2e2eff	-
+CommandBarOptionsMouseDownGlyph	#d6d6d6ff	-
+CommandBarOptionsMouseOverBackgroundBegin	#3d3d3dff	-
+CommandBarOptionsMouseOverBackgroundEnd	#3d3d3dff	-
+CommandBarOptionsMouseOverBackgroundMiddle1	#3d3d3dff	-
+CommandBarOptionsMouseOverBackgroundMiddle2	#3d3d3dff	-
+CommandBarOptionsMouseOverGlyph	#d6d6d6ff	-
+CommandBarSelected	#2e2e2eff	-
+CommandBarSelectedBorder	#7160e8ff	-
+CommandBarSelectedIcon	#2e2e2eff	-
+CommandBarSelectedIconBorder	#7160e8ff	-
+CommandBarSelectedIconDisabled	#2e2e2eff	-
+CommandBarSelectedIconDisabledBorder	#3d3d3dff	-
+CommandBarShadow	#0000004d	-
+CommandBarSplitButtonGlyph	#d6d6d6ff	-
+CommandBarSplitButtonMouseDownGlyph	#d6d6d6ff	-
+CommandBarSplitButtonMouseOverGlyph	#d6d6d6ff	-
+CommandBarSplitButtonSeparator	#666666ff	-
+CommandBarTextActive	#d6d6d6ff	-
+CommandBarTextHover	#fafafaff	-
+CommandBarTextHoverOverSelected	#fafafaff	-
+CommandBarTextInactive	#5c5c5cff	-
+CommandBarTextMouseDown	#fafafaff	-
+CommandBarTextSelected	#fafafaff	-
+CommandBarToolBarBorder	#00000000	-
+CommandBarToolBarSeparator	#3d3d3dff	-
+CommandBarToolBarSeparatorHighlight	#00000000	-
+CommandShelfBackgroundGradientBegin	#1f1f1fff	-
+CommandShelfBackgroundGradientEnd	#1f1f1fff	-
+CommandShelfBackgroundGradientMiddle	#1f1f1fff	-
+CommandShelfHighlightGradientBegin	#1f1f1fff	-
+CommandShelfHighlightGradientEnd	#1f1f1fff	-
+CommandShelfHighlightGradientMiddle	#1f1f1fff	-
+CompletionBorder	#2e2e2eff	-
+ControlEditHintText	#d6d6d6ff	-
+ControlEditRequiredBackground	#e0cfa2ff	-
+ControlEditRequiredHintText	#4d4d4dff	-
+ControlLinkText	#83beebff	-
+ControlLinkTextHover	#fafafaff	-
+ControlLinkTextPressed	#fafafaff	-
+ControlOutline	#333333ff	-
+Dark	#42424200	-
+DebuggerDataTipActiveBackground	#424242ff	-
+DebuggerDataTipActiveBorder	#3d3d3dff	-
+DebuggerDataTipActiveHighlight	#4d4d4dff	-
+DebuggerDataTipActiveHighlightText	#fafafaff	-
+DebuggerDataTipActiveSeparator	#3d3d3dff	-
+DebuggerDataTipActiveText	#fafafaff	-
+DebuggerDataTipInactiveBackground	#2e2e2eff	-
+DebuggerDataTipInactiveBorder	#333333ff	-
+DebuggerDataTipInactiveHighlight	#3d3d3dff	-
+DebuggerDataTipInactiveHighlightText	#d6d6d6ff	-
+DebuggerDataTipInactiveSeparator	#3d3d3dff	-
+DebuggerDataTipInactiveText	#d6d6d6ff	-
+DesignerBackground	#1f1f1fff	-
+DesignerSelectionDots	#424242ff	-
+DesignerTray	#424242ff	-
+DesignerWatermark	#d6d6d6ff	-
+DiagReportBackground	#fafafaff	-
+DiagReportLinkText	#0e70c0ff	-
+DiagReportLinkTextHover	#006cbeff	-
+DiagReportSecondaryPageHeader	#fafafaff	-
+DiagReportSecondaryPageSubtitle	#000000ff	-
+DiagReportSecondaryPageTitle	#403582ff	-
+DiagReportSummaryPageHeader	#403582ff	-
+DiagReportSummaryPageSubtitle	#999999ff	-
+DiagReportSummaryPageTitle	#fafafaff	-
+DiagReportText	#000000ff	-
+Dialog	#d6d6d6ff	#000000ff
+DockTargetBackground	#1f1f1fff	-
+DockTargetBorder	#333333ff	-
+DockTargetButtonBackgroundBegin	#1f1f1fff	-
+DockTargetButtonBackgroundEnd	#1f1f1fff	-
+DockTargetButtonBorder	#3d3d3dff	-
+DockTargetGlyphArrow	#d6d6d6ff	-
+DockTargetGlyphBackgroundBegin	#1f1f1fff	-
+DockTargetGlyphBackgroundEnd	#1f1f1fff	-
+DockTargetGlyphBorder	#d6d6d6ff	-
+DocWellOverflowButtonBackground	#1f1f1fff	-
+DocWellOverflowButtonGlyph	#d6d6d6ff	-
+DocWellOverflowButtonMouseDownBackground	#fafafaff	-
+DocWellOverflowButtonMouseDownBorder	#fafafaff	-
+DocWellOverflowButtonMouseDownGlyph	#000000ff	-
+DocWellOverflowButtonMouseOverBackground	#fafafaff	-
+DocWellOverflowButtonMouseOverBorder	#fafafaff	-
+DocWellOverflowButtonMouseOverGlyph	#000000ff	-
+DropDownBackground	#383838ff	-
+DropDownBorder	#424242ff	-
+DropDownButtonMouseDownBackground	#3d3d3dff	-
+DropDownButtonMouseDownSeparator	#00000000	-
+DropDownButtonMouseOverBackground	#3d3d3dff	-
+DropDownButtonMouseOverSeparator	#00000000	-
+DropDownDisabledBackground	#333333ff	-
+DropDownDisabledBorder	#3d3d3dff	-
+DropDownDisabledGlyph	#808080ff	-
+DropDownDisabledText	#5c5c5cff	-
+DropDownGlyph	#d6d6d6ff	-
+DropDownMouseDownBackground	#3d3d3dff	-
+DropDownMouseDownBorder	#707070ff	-
+DropDownMouseDownGlyph	#d6d6d6ff	-
+DropDownMouseDownText	#fafafaff	-
+DropDownMouseOverBackgroundBegin	#3d3d3dff	-
+DropDownMouseOverBackgroundEnd	#3d3d3dff	-
+DropDownMouseOverBackgroundMiddle1	#3d3d3dff	-
+DropDownMouseOverBackgroundMiddle2	#3d3d3dff	-
+DropDownMouseOverBorder	#424242ff	-
+DropDownMouseOverGlyph	#d6d6d6ff	-
+DropDownMouseOverText	#fafafaff	-
+DropDownPopupBackgroundBegin	#2e2e2eff	-
+DropDownPopupBackgroundEnd	#2e2e2eff	-
+DropDownPopupBorder	#424242ff	-
+DropDownText	#fafafaff	-
+DropShadowBackground	#0000004d	-
+EditorAdditionalContentBorder	#2e2e2eff	-
+EditorExpansionBorder	#333333ff	-
+EditorExpansionFill	#333333ff	-
+EditorExpansionLink	#83beebff	-
+EditorExpansionText	#fafafaff	-
+EnvironmentBackground	#1f1f1fff	-
+EnvironmentBackgroundGradientBegin	#1f1f1fff	-
+EnvironmentBackgroundGradientEnd	#1f1f1fff	-
+EnvironmentBackgroundGradientMiddle1	#1f1f1fff	-
+EnvironmentBackgroundGradientMiddle2	#1f1f1fff	-
+EnvironmentBackgroundTexture1	#1f1f1fff	-
+EnvironmentBackgroundTexture2	#1f1f1fff	-
+ExtensionManagerStarHighlight1	#e0cfa2ff	-
+ExtensionManagerStarHighlight2	#e0cfa2ff	-
+ExtensionManagerStarInactive1	#666666ff	-
+ExtensionManagerStarInactive2	#666666ff	-
+FileTabActiveGroupBackground	#1f1f1fff	-
+FileTabActiveGroupTitleBackground	#3d3d3dff	-
+FileTabBackground	#2e2e2eff	-
+FileTabBorder	#00000000	-
+FileTabButtonDownInactive	#00000000	-
+FileTabButtonDownInactiveBorder	#00000000	-
+FileTabButtonDownInactiveGlyph	#d6d6d6ff	-
+FileTabButtonDownSelectedActive	#00000000	-
+FileTabButtonDownSelectedActiveBorder	#00000000	-
+FileTabButtonDownSelectedActiveGlyph	#d6d6d6ff	-
+FileTabButtonDownSelectedInactive	#00000000	-
+FileTabButtonDownSelectedInactiveBorder	#00000000	-
+FileTabButtonDownSelectedInactiveGlyph	#d6d6d6ff	-
+FileTabButtonHoverInactive	#fafafaff	-
+FileTabButtonHoverInactiveBorder	#00000000	-
+FileTabButtonHoverInactiveGlyph	#000000ff	-
+FileTabButtonHoverSelectedActive	#fafafaff	-
+FileTabButtonHoverSelectedActiveBorder	#00000000	-
+FileTabButtonHoverSelectedActiveGlyph	#000000ff	-
+FileTabButtonHoverSelectedInactive	#fafafaff	-
+FileTabButtonHoverSelectedInactiveBorder	#00000000	-
+FileTabButtonHoverSelectedInactiveGlyph	#000000ff	-
+FileTabButtonProvisionalDownInactive	#2e2e2eff	-
+FileTabButtonProvisionalDownInactiveBorder	#00000000	-
+FileTabButtonProvisionalDownInactiveGlyph	#d6d6d6ff	-
+FileTabButtonProvisionalDownSelectedActive	#2e2e2eff	-
+FileTabButtonProvisionalDownSelectedActiveBorder	#00000000	-
+FileTabButtonProvisionalDownSelectedActiveGlyph	#000000ff	-
+FileTabButtonProvisionalDownSelectedInactive	#fafafaff	-
+FileTabButtonProvisionalDownSelectedInactiveBorder	#00000000	-
+FileTabButtonProvisionalDownSelectedInactiveGlyph	#000000ff	-
+FileTabButtonProvisionalHoverGlyph	#d6d6d6ff	-
+FileTabButtonProvisionalHoverInactive	#fafafaff	-
+FileTabButtonProvisionalHoverInactiveBorder	#00000000	-
+FileTabButtonProvisionalHoverInactiveGlyph	#000000ff	-
+FileTabButtonProvisionalHoverSelectedActive	#fafafaff	-
+FileTabButtonProvisionalHoverSelectedActiveBorder	#00000000	-
+FileTabButtonProvisionalHoverSelectedActiveGlyph	#000000ff	-
+FileTabButtonProvisionalHoverSelectedInactive	#fafafaff	-
+FileTabButtonProvisionalHoverSelectedInactiveBorder	#00000000	-
+FileTabButtonProvisionalHoverSelectedInactiveGlyph	#000000ff	-
+FileTabButtonProvisionalInactiveGlyph	#d6d6d6ff	-
+FileTabButtonProvisionalSelectedActiveGlyph	#d6d6d6ff	-
+FileTabButtonProvisionalSelectedInactiveGlyph	#d6d6d6ff	-
+FileTabButtonSelectedActiveGlyph	#d6d6d6ff	-
+FileTabButtonSelectedInactiveGlyph	#d6d6d6ff	-
+FileTabChannelBackground	#2e2e2eff	-
+FileTabDocumentBorderBackground	#7160e8ff	-
+FileTabDocumentBorderHighlight	#7160e8ff	-
+FileTabDocumentBorderShadow	#00000000	-
+FileTabGradientDark	#2e2e2eff	-
+FileTabGradientLight	#2e2e2eff	-
+FileTabGroupTitleBackground	#3d3d3dff	-
+FileTabHotBorder	#00000000	-
+FileTabHotGlyph	#d6d6d6ff	-
+FileTabHotGradientBottom	#3d3d3dff	-
+FileTabHotGradientTop	#3d3d3dff	-
+FileTabHotText	#fafafaff	-
+FileTabInactiveBorder	#666666ff	-
+FileTabInactiveDocumentBorderBackground	#2e2e2eff	-
+FileTabInactiveDocumentBorderEdge	#2e2e2eff	-
+FileTabInactiveGlyph	#d6d6d6ff	-
+FileTabInactiveGradientBottom	#3d3d3dff	-
+FileTabInactiveGradientTop	#3d3d3dff	-
+FileTabInactiveText	#b2b2b2ff	-
+FileTabIndicatorTextSelectedActive	#fafafaff	-
+FileTabIndicatorTextSelectedInactive	#b2b2b2ff	-
+FileTabLastActiveDocumentBorderBackground	#2e2e2eff	-
+FileTabLastActiveDocumentBorderEdge	#2e2e2eff	-
+FileTabLastActiveGlyph	#d6d6d6ff	-
+FileTabLastActiveGradientBottom	#2e2e2eff	-
+FileTabLastActiveGradientMiddle1	#2e2e2eff	-
+FileTabLastActiveGradientMiddle2	#2e2e2eff	-
+FileTabLastActiveGradientTop	#2e2e2eff	-
+FileTabLastActiveText	#fafafaff	-
+FileTabOverflowTextInactive	#b2b2b2ff	-
+FileTabParentText	#b2b2b2ff	-
+FileTabPrimarySeparator	#3d3d3dff	-
+FileTabProvisionalHover	#3d3d3dff	-
+FileTabProvisionalHoverBorder	#00000000	-
+FileTabProvisionalHoverForeground	#fafafaff	-
+FileTabProvisionalInactive	#2e2e2eff	-
+FileTabProvisionalInactiveBorder	#00000000	-
+FileTabProvisionalInactiveForeground	#d6d6d6ff	-
+FileTabProvisionalSelectedActive	#3d3d3dff	-
+FileTabProvisionalSelectedActiveBorder	#7160e8ff	-
+FileTabProvisionalSelectedActiveForeground	#fafafaff	-
+FileTabProvisionalSelectedInactive	#2e2e2eff	-
+FileTabProvisionalSelectedInactiveBorder	#2e2e2eff	-
+FileTabProvisionalSelectedInactiveForeground	#d6d6d6ff	-
+FileTabScrollBarArrowGlyph	#999999ff	-
+FileTabScrollBarArrowGlyphHover	#999999ff	-
+FileTabScrollBarArrowGlyphPressed	#999999ff	-
+FileTabScrollBarThumb	#4d4d4dff	-
+FileTabScrollBarThumbHover	#999999ff	-
+FileTabScrollBarThumbPressed	#999999ff	-
+FileTabSecondarySeparator	#3d3d3dff	-
+FileTabSelectedBackground	#3d3d3dff	-
+FileTabSelectedBorder	#7160e8ff	-
+FileTabSelectedGradientBottom	#3d3d3dff	-
+FileTabSelectedGradientMiddle1	#3d3d3dff	-
+FileTabSelectedGradientMiddle2	#3d3d3dff	-
+FileTabSelectedGradientTop	#3d3d3dff	-
+FileTabSelectedText	#fafafaff	-
+FileTabText	#b2b2b2ff	-
+FormSmartTagActionTagBorder	#000000ff	-
+FormSmartTagActionTagFill	#fafafaff	-
+FormSmartTagObjectTagBorder	#000000ff	-
+FormSmartTagObjectTagFill	#fafafaff	-
+GrayText	#d6d6d6ff	-
+GridHeadingBackground	#2e2e2eff	-
+GridHeadingText	#fafafaff	-
+GridLine	#000000ff	-
+Halo	#2e2e2eff	-
+HelpHowDoIPaneBackground	#d6d6d6ff	-
+HelpHowDoIPaneLink	#83beebff	-
+HelpHowDoIPaneText	#000000ff	-
+HelpHowDoITaskBackground	#fafafaff	-
+HelpHowDoITaskLink	#83beebff	-
+HelpHowDoITaskText	#000000ff	-
+HelpSearchBackground	#fafafaff	-
+HelpSearchBorder	#666666ff	-
+HelpSearchFilterBackground	#fafafaff	-
+HelpSearchFilterBorder	#666666ff	-
+HelpSearchFilterText	#000000ff	-
+HelpSearchFrameBackground	#d6d6d6ff	-
+HelpSearchFrameText	#000000ff	-
+HelpSearchPanelRules	#7160e8ff	-
+HelpSearchProviderIcon	#000000ff	-
+HelpSearchProviderSelectedBackground	#fafafaff	-
+HelpSearchProviderSelectedText	#000000ff	-
+HelpSearchProviderUnselectedBackground	#d6d6d6ff	-
+HelpSearchProviderUnselectedText	#d6d6d6ff	-
+HelpSearchResultLinkSelected	#fafafaff	-
+HelpSearchResultLinkUnselected	#83beebff	-
+HelpSearchResultSelectedBackground	#fafafaff	-
+HelpSearchResultSelectedText	#000000ff	-
+HelpSearchText	#000000ff	-
+Highlight	#7160e8ff	-
+HighlightText	#fafafaff	-
+HorizontalResizeGrip	#00000000	-
+IconActionFill	#7160e8ff	-
+IconGeneralFill	#999999ff	-
+IconGeneralStroke	#00000000	-
+InactiveBorder	#3d3d3dff	-
+InactiveCaption	#2e2e2eff	-
+InactiveCaptionText	#d6d6d6ff	-
+InfoBackground	#433519ff	-
+InfoText	#fafafaff	-
+Light	#1a1a1a00	-
+LightCaption	#ffffff00	-
+MainWindowActiveBuildingBorder	#7160e8ff	-
+MainWindowActiveCaption	#1f1f1fff	#fafafaff
+MainWindowActiveDebuggingBorder	#ff99a4ff	-
+MainWindowActiveDefaultBorder	#7160e8ff	-
+MainWindowActiveIconBuilding	#d6d6d6ff	-
+MainWindowActiveIconDebugging	#d6d6d6ff	-
+MainWindowActiveIconDefault	#d6d6d6ff	-
+MainWindowActiveIconNoSolution	#999999ff	-
+MainWindowActiveNoSolutionBorder	#707070ff	-
+MainWindowButtonActiveBorder	#00000000	-
+MainWindowButtonActiveGlyph	#d6d6d6ff	-
+MainWindowButtonDown	#383838ff	-
+MainWindowButtonDownBorder	#00000000	-
+MainWindowButtonDownGlyph	#d6d6d6ff	-
+MainWindowButtonHoverActive	#3d3d3dff	-
+MainWindowButtonHoverActiveBorder	#00000000	-
+MainWindowButtonHoverActiveGlyph	#d6d6d6ff	-
+MainWindowButtonHoverInactive	#3d3d3dff	-
+MainWindowButtonHoverInactiveBorder	#00000000	-
+MainWindowButtonHoverInactiveGlyph	#d6d6d6ff	-
+MainWindowButtonInactiveBorder	#00000000	-
+MainWindowButtonInactiveGlyph	#d6d6d6ff	-
+MainWindowCloudEnvironmentActive	#666666ff	#fafafaff
+MainWindowCloudEnvironmentInactive	#2e2e2eff	#fafafaff
+MainWindowInactiveBorder	#3d3d3dff	-
+MainWindowInactiveCaption	#1f1f1fff	#d6d6d6ff
+MainWindowInactiveIconBuilding	#ffffff66	-
+MainWindowInactiveIconDebugging	#ffffff66	-
+MainWindowInactiveIconDefault	#666666ff	-
+MainWindowInactiveIconNoSolution	#ffffff66	-
+MainWindowResizeGripTexture1	#fafafaff	-
+MainWindowResizeGripTexture2	#fafafaff	-
+MainWindowSolutionNameActiveBackground	#424242ff	-
+MainWindowSolutionNameActiveText	#fafafaff	-
+MainWindowSolutionNameInactiveBackground	#1f1f1fff	-
+MainWindowSolutionNameInactiveText	#d6d6d6ff	-
+MdiClientBorder	#333333ff	-
+Medium	#2e2e2e00	-
+Menu	#1a1a1aff	-
+MenuText	#fafafaff	-
+NewProjectBackground	#1f1f1fff	-
+NewProjectItemInactiveBegin	#424242ff	-
+NewProjectItemInactiveBorder	#333333ff	-
+NewProjectItemInactiveEnd	#424242ff	-
+NewProjectItemSelected	#7160e8ff	-
+NewProjectItemSelectedBorder	#7160e8ff	-
+NewProjectProviderHoverBegin	#3d3d3dff	-
+NewProjectProviderHoverEnd	#3d3d3dff	-
+NewProjectProviderHoverForeground	#fafafaff	-
+NewProjectProviderHoverMiddle1	#3d3d3dff	-
+NewProjectProviderHoverMiddle2	#3d3d3dff	-
+NewProjectProviderInactiveBegin	#424242ff	-
+NewProjectProviderInactiveEnd	#424242ff	-
+NewProjectProviderInactiveForeground	#fafafaff	-
+PageContentExpanderChevron	#fafafaff	-
+PageContentExpanderSeparator	#3d3d3dff	-
+PageSideBarExpanderBody	#1f1f1fff	-
+PageSideBarExpanderChevron	#fafafaff	-
+PageSideBarExpanderHeader	#3d3d3dff	-
+PageSideBarExpanderHeaderHover	#4d4d4dff	-
+PageSideBarExpanderHeaderPressed	#424242ff	-
+PageSideBarExpanderSeparator	#3d3d3dff	-
+PageSideBarExpanderText	#fafafaff	-
+PanelBorder	#333333ff	-
+PanelDisabledHyperlinkInsideSelectionActive	#333333ff	#5c5c5cff
+PanelDisabledHyperlinkInsideSelectionInactive	#333333ff	#5c5c5cff
+PanelGradientDark	#1f1f1fff	-
+PanelGradientLight	#1f1f1fff	-
+PanelHoverOverCloseBorder	#3d3d3dff	-
+PanelHoverOverCloseFill	#3d3d3dff	-
+PanelHyperlink	#83beebff	-
+PanelHyperlinkDisabled	#808080ff	-
+PanelHyperlinkHover	#fafafaff	-
+PanelHyperlinkInsideSelection	-	#fafafaff
+PanelHyperlinkInsideSelectionActive	#424242ff	#fafafaff
+PanelHyperlinkInsideSelectionInactive	#424242ff	#fafafaff
+PanelHyperlinkPressed	#fafafaff	-
+PanelSeparator	#3d3d3dff	-
+PanelSubGroupSeparator	#3d3d3dff	-
+PanelText	#fafafaff	-
+PanelTitleBar	#3d3d3dff	-
+PanelTitleBarText	#fafafaff	-
+PanelTitleBarUnselected	#3d3d3dff	-
+ProjectDesignerBackgroundGradientBegin	#2e2e2eff	-
+ProjectDesignerBackgroundGradientEnd	#2e2e2eff	-
+ProjectDesignerBorderInside	#2e2e2eff	-
+ProjectDesignerBorderOutside	#2e2e2eff	-
+ProjectDesignerContentsBackground	#2e2e2eff	-
+ProjectDesignerTabBackgroundGradientBegin	#2e2e2eff	-
+ProjectDesignerTabBackgroundGradientEnd	#2e2e2eff	-
+ProjectDesignerTabSelectedBackground	#403582ff	-
+ProjectDesignerTabSelectedBorder	#7160e8ff	-
+ProjectDesignerTabSelectedHighlight1	#403582ff	-
+ProjectDesignerTabSelectedHighlight2	#403582ff	-
+ProjectDesignerTabSelectedInsideBorder	#7160e8ff	-
+ProjectDesignerTabSepBottomGradientBegin	#2e2e2eff	-
+ProjectDesignerTabSepBottomGradientEnd	#1f1f1fff	-
+ProjectDesignerTabSepTopGradientBegin	#1f1f1fff	-
+ProjectDesignerTabSepTopGradientEnd	#2e2e2eff	-
+QuickCustomizeButton	#1f1f1fff	-
+QuickCustomizeButtonBorder	#707070ff	-
+QuickCustomizeButtonGlyph	#d6d6d6ff	-
+QuickCustomizeButtonGlyphHover	#d6d6d6ff	-
+QuickCustomizeButtonText	#fafafaff	-
+QuickCustomizeButtonTextHover	#fafafaff	-
+RaftedWindowActiveIconBuilding	#fafafaff	-
+RaftedWindowActiveIconDebugging	#fafafaff	-
+RaftedWindowActiveIconDefault	#fafafaff	-
+RaftedWindowActiveIconNoSolution	#fafafaff	-
+RaftedWindowButtonActiveBorder	#00000000	-
+RaftedWindowButtonActiveGlyph	#d6d6d6ff	-
+RaftedWindowButtonDown	#666666ff	-
+RaftedWindowButtonDownBorder	#707070ff	-
+RaftedWindowButtonDownGlyph	#d6d6d6ff	-
+RaftedWindowButtonHoverActive	#4d4d4d72	-
+RaftedWindowButtonHoverActiveBorder	#707070ff	-
+RaftedWindowButtonHoverActiveGlyph	#d6d6d6ff	-
+RaftedWindowButtonHoverInactive	#4d4d4d72	-
+RaftedWindowButtonHoverInactiveBorder	#3d3d3dff	-
+RaftedWindowButtonHoverInactiveGlyph	#d6d6d6ff	-
+RaftedWindowButtonInactiveBorder	#00000000	-
+RaftedWindowButtonInactiveGlyph	#d6d6d6ff	-
+RaftedWindowInactiveIconBuilding	#ffffff66	-
+RaftedWindowInactiveIconDebugging	#ffffff66	-
+RaftedWindowInactiveIconDefault	#ffffff66	-
+RaftedWindowInactiveIconNoSolution	#ffffff66	-
+ScreenTipBackground	#e0cfa2ff	-
+ScreenTipBorder	#e0cfa2ff	-
+ScreenTipText	#1f1f1fff	-
+ScrollBar	#424242ff	-
+ScrollBarArrowBackground	#2e2e2eff	-
+ScrollBarArrowDisabledBackground	#333333ff	-
+ScrollBarArrowGlyph	#999999ff	-
+ScrollBarArrowGlyphDisabled	#808080ff	-
+ScrollBarArrowGlyphMouseOver	#1f1f1fff	-
+ScrollBarArrowGlyphPressed	#1f1f1fff	-
+ScrollBarArrowMouseOverBackground	#999999ff	-
+ScrollBarArrowPressedBackground	#999999ff	-
+ScrollBarBackground	#2e2e2eff	-
+ScrollBarBorder	#2e2e2eff	-
+ScrollBarDisabledBackground	#333333ff	-
+ScrollBarThumbBackground	#4d4d4dff	-
+ScrollBarThumbBorder	#4d4d4dff	-
+ScrollBarThumbDisabled	#3d3d3dff	-
+ScrollBarThumbGlyph	#4d4d4dff	-
+ScrollBarThumbGlyphMouseOverBorder	#707070ff	-
+ScrollBarThumbGlyphPressedBorder	#999999ff	-
+ScrollBarThumbMouseOverBackground	#999999ff	-
+ScrollBarThumbMouseOverBorder	#707070ff	-
+ScrollBarThumbPressedBackground	#999999ff	-
+ScrollBarThumbPressedBorder	#999999ff	-
+SearchBoxBackground	#3d3d3dff	-
+SearchBoxBorder	#3d3d3dff	-
+SearchBoxMouseOverBackgroundBegin	#3d3d3dff	-
+SearchBoxMouseOverBackgroundEnd	#3d3d3dff	-
+SearchBoxMouseOverBackgroundMiddle1	#3d3d3dff	-
+SearchBoxMouseOverBackgroundMiddle2	#3d3d3dff	-
+SearchBoxMouseOverBorder	#424242ff	-
+SearchBoxPressedBackground	#1f1f1fff	-
+SearchBoxPressedBorder	#999999ff	-
+SideBarBackground	#1f1f1fff	-
+SideBarGradientDark	#1f1f1fff	-
+SideBarGradientLight	#1f1f1fff	-
+SideBarText	#fafafaff	-
+SmartTagBorder	#e0cfa2ff	-
+SmartTagFill	#e0cfa2ff	-
+SmartTagHoverBorder	#e0cfa2ff	-
+SmartTagHoverFill	#e0cfa2ff	-
+SmartTagHoverText	#000000ff	-
+SmartTagText	#000000ff	-
+Snaplines	#7160e8ff	-
+SnaplinesPadding	#9183eeff	-
+SnaplinesTextBaseline	#7160e8ff	-
+SortBackground	#1f1f1fff	-
+SortText	#fafafaff	-
+SplashScreenBorder	#3d3d3dff	-
+StartPageBackgroundGradientBegin	#1f1f1fff	-
+StartPageBackgroundGradientEnd	#1f1f1fff	-
+StartPageButtonBorder	#3d3d3dff	-
+StartPageButtonMouseOverBackgroundBegin	#333333ff	-
+StartPageButtonMouseOverBackgroundEnd	#333333ff	-
+StartPageButtonMouseOverBackgroundMiddle1	#333333ff	-
+StartPageButtonMouseOverBackgroundMiddle2	#333333ff	-
+StartPageButtonPinDown	#1a1a1aff	-
+StartPageButtonPinHover	#4d4d4dff	-
+StartPageButtonPinned	#666666ff	-
+StartPageButtonText	#fafafaff	-
+StartPageButtonTextHover	#fafafaff	-
+StartPageButtonUnpinned	#808080ff	-
+StartPageCheckboxCheckmark	#d6d6d6ff	-
+StartPageSelectedItemBackground	#666666ff	-
+StartPageSelectedItemStroke	#808080ff	-
+StartPageSeparator	#3d3d3dff	-
+StartPageTabBackgroundBegin	#1f1f1fff	-
+StartPageTabBackgroundEnd	#1f1f1fff	-
+StartPageTabMouseOverBackgroundBegin	#3d3d3dff	-
+StartPageTabMouseOverBackgroundEnd	#3d3d3dff	-
+StartPageTextBody	#fafafaff	-
+StartPageTextBodySelected	#fafafaff	-
+StartPageTextBodyUnselected	#fafafaff	-
+StartPageTextControlLinkSelected	#83beebff	-
+StartPageTextControlLinkSelectedHover	#fafafaff	-
+StartPageTextDate	#fafafaff	-
+StartPageTextHeading	#d6d6d6ff	-
+StartPageTextHeadingMouseOver	#fafafaff	-
+StartPageTextHeadingSelected	#fafafaff	-
+StartPageTextSubHeading	#d6d6d6ff	-
+StartPageTextSubHeadingMouseOver	#fafafaff	-
+StartPageTextSubHeadingSelected	#fafafaff	-
+StartPageUnselectedItemBackgroundBegin	#333333ff	-
+StartPageUnselectedItemBackgroundEnd	#333333ff	-
+StartPageUnselectedItemStroke	#999999ff	-
+StatusBarBuilding	#403582ff	#fafafaff
+StatusBarDebugging	#861b2dff	#fafafaff
+StatusBarDefault	#424242ff	#fafafaff
+StatusBarHighlight	#0000004c	#fafafaff
+StatusBarNoSolution	#1f1f1fff	#fafafaff
+StatusBarText	#fafafaff	-
+TaskListGridLines	#000000ff	-
+ThreeDDarkShadow	#00000000	-
+ThreeDFace	#424242ff	-
+ThreeDHighlight	#424242ff	-
+ThreeDLightShadow	#00000000	-
+ThreeDShadow	#00000000	-
+TitleBarActive	#1f1f1fff	-
+TitleBarActiveBorder	#7160e8ff	-
+TitleBarActiveGradientBegin	#1f1f1fff	-
+TitleBarActiveGradientEnd	#1f1f1fff	-
+TitleBarActiveGradientMiddle1	#1f1f1fff	-
+TitleBarActiveGradientMiddle2	#1f1f1fff	-
+TitleBarActiveText	#fafafaff	-
+TitleBarDragHandle	#00000000	-
+TitleBarDragHandleActive	#666666ff	-
+TitleBarInactive	#1f1f1fff	-
+TitleBarInactiveGradientBegin	#1f1f1fff	-
+TitleBarInactiveGradientEnd	#1f1f1fff	-
+TitleBarInactiveText	#b2b2b2ff	-
+ToolboxBackground	#1f1f1fff	-
+ToolboxContent	#1f1f1fff	#fafafaff
+ToolboxContentMouseOver	#3d3d3dff	#fafafaff
+ToolboxDisabledContent	#333333ff	#5c5c5cff
+ToolboxDisabledContentMouseOver	#333333ff	#5c5c5cff
+ToolboxDivider	#3d3d3dff	-
+ToolboxGradientDark	#1f1f1fff	-
+ToolboxGradientLight	#1f1f1fff	-
+ToolboxHeadingAccent	#1f1f1fff	-
+ToolboxHeadingBegin	#1f1f1fff	-
+ToolboxHeadingEnd	#1f1f1fff	-
+ToolboxIconHighlight	#1f1f1fff	-
+ToolboxIconShadow	#00000000	-
+ToolboxSelectedHeadingBegin	#2e2e2eff	-
+ToolboxSelectedHeadingEnd	#2e2e2eff	-
+ToolboxSelectedHeadingMiddle1	#2e2e2eff	-
+ToolboxSelectedHeadingMiddle2	#2e2e2eff	-
+ToolTip	#424242ff	#fafafaff
+ToolTipBorder	#3d3d3dff	-
+ToolTipHintText	#d6d6d6ff	-
+ToolWindowBackground	#1f1f1fff	-
+ToolWindowCodeBlockBackground	#525252ff	-
+ToolWindowBorder	#3d3d3dff	-
+ToolWindowButtonActiveGlyph	#d6d6d6ff	-
+ToolWindowButtonDown	#fafafaff	-
+ToolWindowButtonDownActiveGlyph	#1a1a1aff	-
+ToolWindowButtonDownBorder	#00000000	-
+ToolWindowButtonDownInactiveGlyph	#d6d6d6ff	-
+ToolWindowButtonHoverActive	#fafafaff	-
+ToolWindowButtonHoverActiveBorder	#00000000	-
+ToolWindowButtonHoverActiveGlyph	#1a1a1aff	-
+ToolWindowButtonHoverInactive	#fafafaff	-
+ToolWindowButtonHoverInactiveBorder	#00000000	-
+ToolWindowButtonHoverInactiveGlyph	#1a1a1aff	-
+ToolWindowButtonInactive	#fafafaff	-
+ToolWindowButtonInactiveBorder	#00000000	-
+ToolWindowButtonInactiveGlyph	#d6d6d6ff	-
+ToolWindowContentGrid	#2e2e2eff	-
+ToolWindowContentTabGradientBegin	#1f1f1fff	-
+ToolWindowContentTabGradientEnd	#1f1f1fff	-
+ToolWindowFloatingFrame	#2e2e2eff	#fafafaff
+ToolWindowFloatingFrameInactive	#2e2e2eff	#d6d6d6ff
+ToolWindowTabBorder	#1f1f1fff	-
+ToolWindowTabGradientBegin	#1f1f1fff	-
+ToolWindowTabGradientEnd	#1f1f1fff	-
+ToolWindowTabMouseOverBackgroundBegin	#3d3d3dff	-
+ToolWindowTabMouseOverBackgroundEnd	#3d3d3dff	-
+ToolWindowTabMouseOverBorder	#3d3d3dff	-
+ToolWindowTabMouseOverText	#fafafaff	-
+ToolWindowTabSelectedActiveText	#fafafaff	-
+ToolWindowTabSelectedBorder	#1f1f1fff	-
+ToolWindowTabSelectedTab	#1f1f1fff	-
+ToolWindowTabSelectedText	#fafafaff	-
+ToolWindowTabSeparator	#3d3d3dff	-
+ToolWindowTabText	#b2b2b2ff	-
+ToolWindowText	#fafafaff	-
+ToolWindowValidationErrorBorder	#f1bbbdff	-
+ToolWindowValidationErrorText	#f1bbbdff	-
+VerticalResizeGripBegin	#00000000	-
+VerticalResizeGripEnd	#00000000	-
+VerticalResizeGripMiddle	#00000000	-
+VizSurfaceBrownDark	#563f06ff	-
+VizSurfaceBrownLight	#e0cfa2ff	-
+VizSurfaceBrownMedium	#c2a356ff	-
+VizSurfaceDarkGoldDark	#712d09ff	-
+VizSurfaceDarkGoldLight	#efc4adff	-
+VizSurfaceDarkGoldMedium	#df8f64ff	-
+VizSurfaceGoldDark	#835c00ff	-
+VizSurfaceGoldLight	#f9e2aeff	-
+VizSurfaceGoldMedium	#f3c761ff	-
+VizSurfaceGreenDark	#063c06ff	-
+VizSurfaceGreenLight	#9ad39aff	-
+VizSurfaceGreenMedium	#4ca64cff	-
+VizSurfacePlumDark	#43002cff	-
+VizSurfacePlumLight	#d696c0ff	-
+VizSurfacePlumMedium	#ae4689ff	-
+VizSurfaceRedDark	#751d20ff	-
+VizSurfaceRedLight	#f1bbbdff	-
+VizSurfaceRedMedium	#e37d81ff	-
+VizSurfaceSoftBlueDark	#00656dff	-
+VizSurfaceSoftBlueLight	#a6e8edff	-
+VizSurfaceSoftBlueMedium	#57d2daff	-
+VizSurfaceSteelBlueDark	#001665ff	-
+VizSurfaceSteelBlueLight	#a3b2e9ff	-
+VizSurfaceSteelBlueMedium	#5470d3ff	-
+VizSurfaceStrongBlueDark	#004377ff	-
+VizSurfaceStrongBlueLight	#a9d3f2ff	-
+VizSurfaceStrongBlueMedium	#5ca9e5ff	-
+VSBrandingText	#fafafaff	-
+Window	#1f1f1fff	-
+WindowFrame	#2e2e2eff	-
+WindowText	#fafafaff	-
+WizardOrientationPanelBackground	#fafafaff	-
+WizardOrientationPanelText	#000000ff	-
+[4370282e-987e-4ac4-ad14-5ffed2ad1e14]	Find
+AlertBorder	#7160e8ff	-
+DropDownMenuMouseDown	#1a1a1aff	#fafafaff
+ErrorBorder	#ff99a4ff	-
+UnfocusedDropdown	#242424ff	#fafafaff
+[40cdc500-10ac-41df-a533-6af2aaaa0c4b]	GraphicsDebugger
+KeyLabelText	-	#ff99a4ff
+[4997f547-1379-456e-b985-2f413cdfa536]	Header
+Default	#1f1f1fff	#fafafaff
+Glyph	#d6d6d6ff	-
+MouseDown	#3d3d3dff	#fafafaff
+MouseDownGlyph	#d6d6d6ff	-
+MouseOver	#3d3d3dff	#fafafaff
+MouseOverGlyph	#d6d6d6ff	-
+SeparatorLine	#3d3d3dff	-
+[832df9d1-d9a9-4eb7-ad13-ff5b421f7432]	InfoBar
+Button	#00000000	#fafafaff
+ButtonBorder	#3d3d3dff	-
+ButtonDisabled	#00000000	#5c5c5cff
+ButtonDisabledBorder	#3d3d3dff	-
+ButtonFocus	#ffffff1a	#fafafaff
+ButtonFocusBorder	#707070ff	-
+ButtonMouseDown	#ffffff1a	#fafafaff
+ButtonMouseDownBorder	#ffffff40	-
+ButtonMouseOver	#ffffff1a	#fafafaff
+ButtonMouseOverBorder	#ffffff40	-
+CloseButton	#00000000	-
+CloseButtonBorder	#00000000	-
+CloseButtonDown	#d6d6d6ff	-
+CloseButtonDownBorder	#707070ff	-
+CloseButtonDownGlyph	#000000ff	-
+CloseButtonGlyph	#d6d6d6ff	-
+CloseButtonHover	#d6d6d6ff	-
+CloseButtonHoverBorder	#707070ff	-
+CloseButtonHoverGlyph	#000000ff	-
+Hyperlink	-	#83beebff
+HyperlinkMouseDown	-	#fafafaff
+HyperlinkMouseOver	-	#fafafaff
+InfoBarBackground	#433519ff	#fafafaff
+InfoBarBorder	#433519ff	-
+[63f9718c-889b-4814-a3b4-6e81d14f1156]	InformationBadge
+Background	#424242ff	-
+BackgroundDisabled	#ffffff00	-
+BackgroundFocused	#9183eeff	-
+BackgroundHover	#403582ff	-
+BackgroundPressed	#9183eeff	-
+Text	#d6d6d6ff	-
+TextDisabled	#5c5c5cff	-
+TextFocused	#fafafaff	-
+TextHover	#fafafaff	-
+TextPressed	#fafafaff	-
+[ffa74b06-e011-49be-a58c-3efaa4b957d5]	IntelliTrace
+DebugHistoryControlPanel	#1f1f1fff	#fafafaff
+IntelliTraceTimelineBreakAllBorder	#d6d6d6ff	-
+IntelliTraceTimelineBreakAllFill	#999999ff	-
+IntelliTraceTImelineBreakpointBorder	#ff99a4ff	-
+IntelliTraceTimelineBreakpointFill	#ff99a4ff	-
+IntelliTraceTimelineExceptionBorder	#ff99a4ff	-
+IntelliTraceTimelineExceptionFill	#ff99a4ff	-
+IntelliTraceTimelineStepBorder	#e0cfa2ff	-
+IntelliTraceTimelineStepFill	#835c00ff	-
+ReportAccentBackground	#ffffff00	-
+ReportHeaderActive	#424242ff	#fafafaff
+VizSurfaceRedDarkHighlight	#f1bbbdff	-
+VizSurfaceRedDarkHover	#f1bbbdff	-
+VizSurfaceRedDarkText	#f1bbbdff	-
+[63dec435-18e1-4e62-a9a9-0495fcb524a3]	ListViewGrid
+Border	#707070ff	-
+GridLines	#424242ff	-
+SelectedCellBorder	#707070ff	-
+[b239f458-9f75-4376-959b-4d48b89337f4]	ManifestDesigner
+Background	#1f1f1fff	#fafafaff
+DescriptionPane	#333333ff	#fafafaff
+TabActive	#1f1f1fff	#fafafaff
+TabInactive	#333333ff	#fafafaff
+TabMouseOver	#424242ff	#fafafaff
+Watermark	#1f1f1fff	#d6d6d6ff
+[d58e4793-9fe6-450b-b200-b93a3c17aa12]	NavigateTo
+ResultList	#1f1f1fff	#fafafaff
+ResultListAccentBorder	#7160e8ff	-
+ResultListBorder	#333333ff	-
+ResultListDescriptionText	#fafafaff	-
+ResultListItem	#403582ff	#fafafaff
+ResultListItemDescriptionText	#fafafaff	-
+[c36c426e-31c9-4048-84cf-31c111d65ec0]	NewProjectDialog
+Background	#2e2e2eff	-
+BackgroundLowerRegion	#1f1f1fff	#fafafaff
+CheckBox	#1f1f1fff	#fafafaff
+CheckBoxMouseOver	#1f1f1fff	#fafafaff
+Content	#1f1f1fff	#fafafaff
+ContentInactiveSelected	#424242ff	#fafafaff
+ContentMouseOver	#3d3d3dff	#fafafaff
+ContentSelected	#3d3d3dff	#fafafaff
+ContentSelectedBorder	#707070ff	-
+Details	#2e2e2eff	#fafafaff
+Hyperlink	#83beebff	-
+HyperlinkHover	#fafafaff	-
+ImageBorder	#3d3d3dff	#fafafaff
+InputFocusBorder	#707070ff	-
+PageButtonBorder	#00000000	-
+TextBoxBackground	#383838ff	#fafafaff
+TextBoxBorder	#424242ff	-
+TextBoxDisabled	#333333ff	#5c5c5cff
+TextBoxDisabledBorder	#3d3d3dff	-
+TextBoxFocused	#1f1f1fff	#fafafaff
+TextBoxMouseOverBorder	#424242ff	-
+TextBoxSelection	#006cbeff	-
+TreeArrow	#2e2e2e00	#fafafaff
+TreeArrowChecked	#d6d6d6ff	#fafafaff
+TreeArrowMouseOver	#00000000	#a79cf1ff
+WatermarkText	-	#d6d6d6ff
+WizardBackgroundLowerRegion	#1f1f1fff	-
+Wonderbar	#2e2e2eff	#fafafaff
+WonderbarMouseOver	#3d3d3dff	#fafafaff
+WonderbarSelectedBorder	#707070ff	-
+WonderbarTreeInactiveSelected	#383838ff	#fafafaff
+WonderbarTreeSelected	#9183eeff	#1a1a1aff
+[800c5171-6625-4a74-b3e2-a6cd0b4698d4]	NotificationBubble
+NotificationBubbleBackground	#1f1f1fff	-
+NotificationBubbleBorder	#707070ff	-
+NotificationBubbleCloseButtonGlyph	-	#d6d6d6ff
+NotificationBubbleCloseButtonHoverGlyph	-	#d6d6d6ff
+NotificationBubbleCloseButtonPressedGlyph	-	#d6d6d6ff
+NotificationBubbleForeground	-	#fafafaff
+NotificationBubbleHyperlink	#83beebff	-
+NotificationBubbleWindowButton	#00000000	-
+NotificationBubbleWindowButtonBorder	#00000000	-
+NotificationBubbleWindowButtonDown	#1a1a1aff	-
+NotificationBubbleWindowButtonDownBorder	#707070ff	-
+NotificationBubbleWindowButtonDownGlyph	#d6d6d6ff	-
+NotificationBubbleWindowButtonGlyph	#d6d6d6ff	-
+NotificationBubbleWindowButtonHover	#3d3d3dff	-
+NotificationBubbleWindowButtonHoverBorder	#3d3d3dff	-
+NotificationBubbleWindowButtonHoverGlyph	#d6d6d6ff	-
+NotificationBubbleWindowPanel	#242424ff	#fafafaff
+[94acf70f-a81d-4512-a31d-8196616751ee]	ProgressBar
+Background	#707070ff	-
+IndicatorFill	#7160e8ff	-
+IndicatorFillCritical	#ff99a4ff	-
+IndicatorFillWarning	#e0cfa2ff	-
+[ef1a2d2c-5d16-4ddb-8d04-79d0f6c1c56e]	ProjectDesigner
+Background	#1f1f1fff	-
+CategoryTab	#1f1f1fff	#fafafaff
+MouseOverCategoryTab	#3d3d3dff	#fafafaff
+SelectedCategoryTab	#403582ff	#fafafaff
+[8fafb063-4106-4756-81dc-d7769f24d056]	Promotion
+LightboxBackgroundOverlay	#000000cc	-
+LightboxDialogBackgroundPanel	#424242ff	-
+LightboxDialogButton	#7160e8ff	#fafafaff
+LightboxDialogButtonBorder	#7160e8ff	-
+LightboxDialogButtonBorderDisabled	#3d3d3dff	-
+LightboxDialogButtonBorderFocused	#7160e8ff	-
+LightboxDialogButtonBorderHover	#7160e8ff	-
+LightboxDialogButtonBorderPressed	#7160e8ff	-
+LightboxDialogButtonDisabled	#333333ff	#5c5c5cff
+LightboxDialogButtonFocused	#7160e8ff	#fafafaff
+LightboxDialogButtonHover	#7160e8ff	#fafafaff
+LightboxDialogButtonPressed	#7160e8ff	#fafafaff
+LightboxDialogCloseButtonGlyph	-	#d6d6d6ff
+LightboxDialogCloseButtonGlyphFocused	-	#d6d6d6ff
+LightboxDialogCloseButtonGlyphHover	-	#d6d6d6ff
+LightboxDialogHeading	#7160e8ff	#fafafaff
+LightboxDialogHeadline	#000000ff	-
+LightboxDialogPanelBodyText	#fafafaff	-
+LightboxDialogPanelBorder	#666666ff	-
+[f1095fad-881f-45f1-8580-589e10325eb8]	SearchControl
+ActionButtonDisabledGlyph	#808080ff	-
+ActionButtonMouseDown	#00000000	-
+ActionButtonMouseDownBorder	#00000000	-
+ActionButtonMouseDownGlyph	#d6d6d6ff	-
+ActionButtonMouseOver	#00000000	-
+ActionButtonMouseOverBorder	#00000000	-
+ActionButtonMouseOverGlyph	#d6d6d6ff	-
+ClearGlyph	#d6d6d6ff	-
+Disabled	#333333ff	#5c5c5cff
+DisabledBorder	#3d3d3dff	-
+DisabledDownButtonGlyph	#5c5c5cff	-
+DropDownSeparator	#00000000	-
+FocusedBackground	#1f1f1fff	#fafafaff
+FocusedBorder	#999999ff	-
+FocusedClearGlyph	#d6d6d6ff	-
+FocusedDropDownButton	#00000000	-
+FocusedDropDownButtonBorder	#00000000	-
+FocusedDropDownButtonGlyph	#d6d6d6ff	-
+FocusedDropDownSeparator	#00000000	-
+FocusedSearchGlyph	#d6d6d6ff	-
+FocusedStopGlyph	#d6d6d6ff	-
+MouseDownDropDownButton	#00000000	-
+MouseDownDropDownButtonBorder	#00000000	-
+MouseDownDropDownButtonGlyph	#d6d6d6ff	-
+MouseOverBackground	#3d3d3dff	#fafafaff
+MouseOverBorder	#424242ff	-
+MouseOverClearGlyph	#d6d6d6ff	-
+MouseOverDropDownButton	#00000000	-
+MouseOverDropDownButtonBorder	#00000000	-
+MouseOverDropDownButtonGlyph	#d6d6d6ff	-
+MouseOverDropDownSeparator	#00000000	-
+MouseOverSearchGlyph	#d6d6d6ff	-
+MouseOverStopGlyph	#d6d6d6ff	-
+MouseOverWatermarkText	#d6d6d6ff	-
+PopupBorder	#424242ff	-
+PopupButtonMouseDownBackgroundGradientBegin	#00000000	-
+PopupButtonMouseDownBackgroundGradientEnd	#00000000	-
+PopupButtonMouseDownBackgroundGradientMiddle1	#00000000	-
+PopupButtonMouseDownBackgroundGradientMiddle2	#00000000	-
+PopupButtonMouseDownBorder	#00000000	-
+PopupButtonMouseDownText	#fafafaff	-
+PopupButtonMouseOverText	#fafafaff	-
+PopupButtonText	#fafafaff	-
+PopupCheckboxCheckmark	#d6d6d6ff	-
+PopupCheckboxMouseDownText	#fafafaff	-
+PopupCheckboxMouseOverText	#fafafaff	-
+PopupCheckboxText	#fafafaff	-
+PopupControlMouseDownBackgroundGradientBegin	#2e2e2eff	-
+PopupControlMouseDownBackgroundGradientEnd	#2e2e2eff	-
+PopupControlMouseDownBackgroundGradientMiddle1	#2e2e2eff	-
+PopupControlMouseDownBackgroundGradientMiddle2	#2e2e2eff	-
+PopupControlMouseDownBorder	#424242ff	-
+PopupControlMouseOverBackgroundGradientBegin	#3d3d3dff	-
+PopupControlMouseOverBackgroundGradientEnd	#3d3d3dff	-
+PopupControlMouseOverBackgroundGradientMiddle1	#3d3d3dff	-
+PopupControlMouseOverBackgroundGradientMiddle2	#3d3d3dff	-
+PopupControlMouseOverBorder	#999999ff	-
+PopupItemsListBackgroundGradientBegin	#2e2e2eff	-
+PopupItemsListBackgroundGradientEnd	#2e2e2eff	-
+PopupItemText	#fafafaff	-
+PopupMouseOverItemText	#fafafaff	-
+PopupSectionBackgroundGradientBegin	#2e2e2eff	-
+PopupSectionBackgroundGradientEnd	#2e2e2eff	-
+PopupSectionHeaderGradientBegin	#1a1a1aff	-
+PopupSectionHeaderGradientEnd	#1a1a1aff	-
+PopupSectionHeaderSeparator	#3d3d3dff	-
+PopupSectionHeaderText	#d6d6d6ff	-
+SearchActiveBackground	#1f1f1fff	#fafafaff
+SearchGlyph	#d6d6d6ff	-
+Selection	#006cbeff	#fafafaff
+StopGlyph	#d6d6d6ff	-
+Unfocused	#383838ff	#fafafaff
+UnfocusedBorder	#424242ff	-
+UnfocusedDropDownButton	#00000000	-
+UnfocusedDropDownButtonBorder	#00000000	-
+UnfocusedDropDownButtonGlyph	#d6d6d6ff	-
+UnfocusedWatermarkText	#d6d6d6ff	-
+[7e8da76d-24b4-447c-8ece-ff8e0e73f0d4]	SharePointTools
+DesignerDefaultTab	#333333ff	#fafafaff
+DesignerMouseOverTab	#424242ff	#fafafaff
+DesignerSelectedTab	#d6d6d6ff	#000000ff
+DesignerWindow	#333333ff	#000000ff
+[65d78f35-869e-4bf3-8e52-991fee554a16]	StartPage
+AzureInvitationBannerTitle	-	#fafafaff
+DefaultBannerLink	-	#83beebff
+DefaultBannerLinkHover	-	#fafafaff
+DefaultBannerLinkPressed	-	#fafafaff
+DisabledProjectCommand	-	#5c5c5cff
+DiscoverTitleText	-	#fafafaff
+ItemHeadingText	-	#fafafaff
+MRUSecondaryForeground	#868686ff	-
+StartPageBackgroundGradientBegin	#424242ff	-
+StartPageBackgroundGradientEnd	#333333ff	-
+StartPageBackgroundOpacity	#00000033	-
+StartPageButton	#383838ff	#fafafaff
+StartPageButtonBorder	-	#3d3d3dff
+StartPageButtonMouseDown	#3d3d3dff	#fafafaff
+StartPageButtonMouseDownBorder	-	#707070ff
+StartPageButtonMouseOver	#666666ff	#fafafaff
+StartPageButtonMouseOverBorder	-	#707070ff
+StartPageCheckBoxBackground	#1f1f1fff	-
+StartPageCheckBoxBorder	-	#3d3d3dff
+StartPageCheckBoxCheckMark	-	#fafafaff
+StartPageCheckBoxMouseOverBackground	#1a1a1aff	-
+StartPageCheckBoxMouseOverBorder	-	#707070ff
+StartPageCheckBoxMouseOverCheckMark	-	#fafafaff
+StartPageCheckBoxMouseOverText	-	#fafafaff
+StartPageCheckBoxPressedBackground	#1a1a1aff	-
+StartPageCheckBoxPressedBorder	-	#999999ff
+StartPageCheckBoxPressedCheckMark	-	#fafafaff
+StartPageCheckBoxPressedText	-	#fafafaff
+StartPageCheckBoxText	-	#fafafaff
+StartPageCloseButtonDownGlyph	-	#d6d6d6ff
+StartPageCloseButtonGlyph	-	#d6d6d6ff
+StartPageCloseButtonHoverGlyph	-	#d6d6d6ff
+StartPageDefaultBannerBackground	#1f1f1fff	-
+StartPageExpander	#4d4d4dff	#fafafaff
+StartPageExpanderHover	#4d4d4dff	#fafafaff
+StartPageExpanderPressed	#4d4d4dff	#fafafaff
+StartPageHeadingText	-	#fafafaff
+StartPageLeftPanelBackground	#1f1f1fff	-
+StartPageListItem	-	#fafafaff
+StartPageListItemGlyph	#d6d6d6ff	-
+StartPageListItemGlyphHover	#1a1a1aff	-
+StartPageListItemGlyphPressed	#d6d6d6ff	-
+StartPageListItemHover	#333333ff	#fafafaff
+StartPageListItemPressed	#3d3d3dff	#fafafaff
+StartPageNewsBackground	#2e2e2eff	-
+StartPageNewText	#e0cfa2ff	#1f1f1fff
+StartPageNotificationDot	-	#e0cfa2ff
+StartPageNotificationDotBorder	-	#3d3d3dff
+StartPagePartitionLine	#333333ff	-
+StartPageSupportText	-	#fafafaff
+StartPageSupportTextHover	-	#fafafaff
+StartPageSupportTextPressed	-	#fafafaff
+StartPageTimeStamp	-	#fafafaff
+StartPageTitleText	-	#9183eeff
+UserConsent	#e0cfa2ff	-
+VideoRSSItem	#2e2e2eff	-
+VideoRSSItemDuration	-	#fafafaff
+VideoRSSItemDurationMouseOver	-	#fafafaff
+VideoRSSItemDurationPressed	-	#fafafaff
+VideoRSSItemHover	#333333ff	-
+VideoRSSItemPressed	#403582ff	-
+VideoRSSItemTitle	-	#fafafaff
+VideoRSSItemTitleMouseOver	-	#fafafaff
+VideoRSSItemTitlePressed	-	#fafafaff
+VisualStudioLogoText	-	#fafafaff
+[a2859846-e4aa-452d-ac41-8cc0e4e72e4c]	ThemedAcceleratedDialog
+AltButtonBackground	#3d3d3dff	-
+AltButtonBorder	#424242ff	-
+AltButtonHover	#4d4d4dff	-
+AltButtonMouseDown	#333333ff	-
+AltButtonText	#fafafaff	-
+AltButtonTextHover	#fafafaff	-
+Hyperlink	-	#83beebff
+HyperlinkHover	-	#fafafaff
+HyperlinkMouseDown	-	#fafafaff
+PanelBackground	#000000ff	-
+SignInButton	#5648b0ff	-
+SignInButtonHover	#403582ff	-
+SignInButtonMouseDown	#5648b0ff	-
+SignInButtonText	#fafafaff	-
+Text	-	#fafafaff
+[5e04b2a9-e443-48db-8791-63a2a71cfbd7]	ThemedDialog
+ActionButtonBackground	#383838ff	-
+ActionButtonBackgroundActive	#221d46ff	-
+ActionButtonStroke	#424242ff	-
+ActionButtonStrokeActive	#999999ff	-
+ActionButtonStrokeHover	#7160e8ff	-
+ActionButtonText	#fafafaff	-
+ActionButtonTextActive	#fafafaff	-
+CloseWindowButtonHover	#c42b1cff	#fafafaff
+GridHeadingBackground	#00000000	-
+GridHeadingHoverBackground	#00000000	-
+GridHeadingHoverText	#fafafaff	-
+GridHeadingText	#d6d6d6ff	-
+GridLine	#666666ff	-
+HeaderText	#fafafaff	-
+Hyperlink	#83beebff	-
+HyperlinkDisabled	#5c5c5cff	-
+HyperlinkHover	#fafafaff	-
+HyperlinkOnListItemHover	#83beebff	-
+HyperlinkPressed	#fafafaff	-
+ListBox	#242424ff	#fafafaff
+ListBoxBorder	#424242ff	-
+ListBoxDisabled	#666666ff	-
+ListBoxDisabledBorder	#3d3d3dff	-
+ListItemDisabledText	#5c5c5cff	-
+ListItemMouseOver	#3d3d3dff	#fafafaff
+PromotionBoxBackground	#424242ff	-
+PromotionBoxBorder	#424242ff	-
+PromotionBoxText	#fafafaff	-
+SectionDivider	#3d3d3dff	-
+SelectedItemActive	#3d3d3dff	#fafafaff
+SelectedItemInactive	#2e2e2eff	#fafafaff
+StartWindowDescription	-	#fafafaff
+StartWindowDescriptionActive	-	#fafafaff
+StartWindowDescriptionHover	-	#fafafaff
+TagBackground	#3d3d3dff	-
+TagBorder	#242424ff	-
+TagText	#fafafaff	-
+TemplateNewTag	#403582ff	#fafafaff
+TemplateNewTagSelected	#7160e8ff	#fafafaff
+ValidationError	#ff99a4ff	-
+ValidationErrorText	#ff99a4ff	-
+WindowBorder	#3d3d3dff	-
+WindowButton	#00000000	-
+WindowButtonBorder	#00000000	-
+WindowButtonDown	#383838ff	-
+WindowButtonDownBorder	#707070ff	-
+WindowButtonDownGlyph	#d6d6d6ff	-
+WindowButtonGlyph	#d6d6d6ff	-
+WindowButtonHover	#3d3d3dff	-
+WindowButtonHoverBorder	#707070ff	-
+WindowButtonHoverGlyph	#d6d6d6ff	-
+WindowPanel	#242424ff	#fafafaff
+WizardFooter	#2e2e2eff	-
+[e2961a72-48a5-4da7-8168-1fee490f78a7]	ThemedUtilityDialog
+ActiveCaption	#2e2e2eff	#d6d6d6ff
+WindowBorder	#707070ff	-
+WindowButton	#00000000	-
+WindowButtonBorder	#00000000	-
+WindowButtonDown	#1a1a1aff	-
+WindowButtonDownBorder	#707070ff	-
+WindowButtonDownGlyph	#d6d6d6ff	-
+WindowButtonGlyph	#d6d6d6ff	-
+WindowButtonHover	#4d4d4d72	-
+WindowButtonHoverBorder	#707070ff	-
+WindowButtonHoverGlyph	#d6d6d6ff	-
+WindowPanel	#242424ff	#fafafaff
+[92ecf08e-8b13-4cf4-99e9-ae2692382185]	TreeView
+Background	#1f1f1fff	#fafafaff
+DragDropInsertionArrow	#ff99a4ff	-
+DragDropInsertionArrowBorder	#707070ff	-
+DragOverItem	#403582ff	#fafafaff
+DragOverItemGlyph	#d6d6d6ff	-
+DragOverItemGlyphMouseOver	#d6d6d6ff	-
+FocusVisualBorder	#707070ff	-
+Glyph	#d6d6d6ff	-
+GlyphMouseOver	#d6d6d6ff	-
+HighlightedSpan	#006cbeff	#fafafaff
+ItemAdornment	-	#d6d6d6ff
+SelectedItemActive	#3d3d3dff	#fafafaff
+SelectedItemActiveGlyph	#d6d6d6ff	-
+SelectedItemActiveGlyphMouseOver	#d6d6d6ff	-
+SelectedItemInactive	#383838ff	#fafafaff
+SelectedItemInactiveGlyph	#d6d6d6ff	-
+SelectedItemInactiveGlyphMouseOver	#d6d6d6ff	-
+ValidationSquiggles	#ff99a4ff	-
+[d1fae935-144d-45a6-af9a-d615e3cd7b75]	UnthemedDialog
+Hyperlink	-	#006cbeff
+HyperlinkHover	-	#00243fff
+HyperlinkPressed	-	#00243fff
+[b6d9f1fc-e422-4755-a014-3fb666d831dc]	UserInformation
+ErrorBackground	#e0cfa2ff	-
+ErrorHyperlink	#83beebff	-
+ErrorText	#000000ff	-
+IDCardBackground	#000000ff	-
+IDCardBorder	#3d3d3dff	-
+IDCardInactiveText	#d6d6d6ff	-
+IDCardMinimalModeInactiveText	#d6d6d6ff	-
+IDCardMinimalModeInactiveWindowInactiveText	#d6d6d6ff	-
+IDCardMinimalModeInactiveWindowText	#fafafaff	-
+IDCardMinimalModeText	#fafafaff	-
+IDCardSeparator	#3d3d3dff	#fafafaff
+IDCardText	#fafafaff	-
+ActiveAccountText	-	#000000ff
+[5d42b198-efca-431c-92aa-8b595d0d39c2]	UserNotifications
+BadgeButtonCountActive	#7160e8ff	#fafafaff
+BadgeButtonCountInactive	#7160e8ff	#fafafaff
+BadgeButtonCountMouseDown	#7160e8ff	#fafafaff
+BadgeButtonCountMouseOverActive	#7160e8ff	#fafafaff
+BadgeButtonCountMouseOverInactive	#7160e8ff	#fafafaff
+BadgeButtonCriticalActive	#ff99a4ff	-
+BadgeButtonCriticalActiveBorder	#ff99a4ff	-
+BadgeButtonCriticalActiveGlyph	#d6d6d6ff	-
+BadgeButtonCriticalInactive	#ff99a4ff	-
+BadgeButtonCriticalInactiveBorder	#ff99a4ff	-
+BadgeButtonCriticalInactiveGlyph	#d6d6d6ff	-
+BadgeButtonMouseDownCritical	#ff99a4ff	-
+BadgeButtonMouseDownCriticalBorder	#ff99a4ff	-
+BadgeButtonMouseDownCriticalGlyph	#d6d6d6ff	-
+BadgeButtonMouseDownVSUpdate	#e0cfa2ff	-
+BadgeButtonMouseDownVSUpdateBorder	#e0cfa2ff	-
+BadgeButtonMouseDownVSUpdateGlyph	#000000ff	-
+BadgeButtonMouseOverCriticalActive	#ff99a4ff	-
+BadgeButtonMouseOverCriticalActiveBorder	#ff99a4ff	-
+BadgeButtonMouseOverCriticalActiveGlyph	#d6d6d6ff	-
+BadgeButtonMouseOverCriticalInactive	#ff99a4ff	-
+BadgeButtonMouseOverCriticalInactiveBorder	#ff99a4ff	-
+BadgeButtonMouseOverCriticalInactiveGlyph	#d6d6d6ff	-
+BadgeButtonMouseOverVSUpdateActive	#e0cfa2ff	-
+BadgeButtonMouseOverVSUpdateActiveBorder	#e0cfa2ff	-
+BadgeButtonMouseOverVSUpdateActiveGlyph	#000000ff	-
+BadgeButtonMouseOverVSUpdateInactive	#e0cfa2ff	-
+BadgeButtonMouseOverVSUpdateInactiveBorder	#e0cfa2ff	-
+BadgeButtonMouseOverVSUpdateInactiveGlyph	#000000ff	-
+BadgeButtonVSUpdateActive	#e0cfa2ff	-
+BadgeButtonVSUpdateActiveBorder	#e0cfa2ff	-
+BadgeButtonVSUpdateActiveGlyph	#000000ff	-
+BadgeButtonVSUpdateInactive	#e0cfa2ff	-
+BadgeButtonVSUpdateInactiveBorder	#e0cfa2ff	-
+BadgeButtonVSUpdateInactiveGlyph	#000000ff	-
+Content	#1f1f1fff	#fafafaff
+IgnoredBackground	#2e2e2eff	-
+IgnoredBorder	#3d3d3dff	-
+IgnoredHyperlink	#83beebff	-
+IgnoredMouseOverBackground	#3d3d3dff	-
+IgnoredMouseOverBorder	#707070ff	-
+IgnoredMouseOverHyperlink	#fafafaff	-
+IgnoredSelectedBackground	#d6d6d6ff	-
+IgnoredSelectedBorder	#d6d6d6ff	-
+IgnoredSelectedHyperlink	#83beebff	-
+IgnoredSubtitleMouseOverText	#d6d6d6ff	-
+IgnoredSubtitleSelectedText	#d6d6d6ff	-
+IgnoredSubtitleText	#d6d6d6ff	-
+IgnoredTitleMouseOverText	#fafafaff	-
+IgnoredTitleSelectedText	#000000ff	-
+IgnoredTitleText	#fafafaff	-
+IndicatorBubble	#ff99a4ff	#000000ff
+IndicatorBubbleDebugging	#ff99a4ff	#000000ff
+NotificationBackground	#1f1f1fff	-
+NotificationBorder	#1f1f1fff	-
+NotificationGlyph	#1f1f1fff	#d6d6d6ff
+NotificationGlyphMouseDown	#666666ff	#d6d6d6ff
+NotificationGlyphMouseDownBorder	#666666ff	-
+NotificationGlyphMouseOver	#d6d6d6ff	#000000ff
+NotificationGlyphMouseOverBorder	#d6d6d6ff	-
+NotificationMouseOverBackground	#3d3d3dff	-
+NotificationMouseOverBorder	#707070ff	-
+NotificationSelectedBackground	#2e2e2eff	-
+NotificationSelectedBorder	#666666ff	-
+SeverityCritical	#ff99a4ff	-
+SeverityImportant	#e0cfa2ff	-
+SeverityInformative	#333333ff	-
+SeverityVSUpdate	#e0cfa2ff	-
+SubtitleMouseOverText	#fafafaff	-
+SubtitleSelectedText	#fafafaff	-
+SubtitleText	#d6d6d6ff	-
+TitleMouseOverText	#fafafaff	-
+TitleSelectedText	#fafafaff	-
+TitleText	#fafafaff	-
+ToastActionButton	#2e2e2eff	-
+ToastActionButtonBorder	#3d3d3dff	-
+ToastActionButtonBorderDisabled	#3d3d3dff	-
+ToastActionButtonBorderHover	#333333ff	-
+ToastActionButtonBorderPressed	#999999ff	-
+ToastActionButtonDisabled	#333333ff	-
+ToastActionButtonHover	#4d4d4dff	-
+ToastActionButtonPressed	#7160e8ff	-
+ToastActionButtonText	#fafafaff	-
+ToastActionButtonTextDisabled	#5c5c5cff	-
+ToastActionButtonTextHover	#fafafaff	-
+ToastActionButtonTextPressed	#fafafaff	-
+ToastGlyphButton	#d6d6d6ff	-
+ToastGlyphButtonHover	#7160e8ff	-
+ToastGlyphButtonPressed	#7160e8ff	-
+ToastMessageText	#fafafaff	-
+ToastPanelBackground	#1f1f1fff	-
+ToastPanelBorder	#666666ff	-
+ToastTitleText	#fafafaff	-
+[53212856-7528-403d-84e6-76820f4cef73]	VisualStudioInstaller
+Background	#ffffffff	-
+BodyText	#000000ff	-
+Border	#707070ff	-
+HeaderText	#000000ff	-
+HeaderTextBrand	#7160e8ff	-
+Hyperlink	#83beebff	-
+HyperlinkHover	#fafafaff	-
+HyperlinkPressed	#fafafaff	-
+PivotBar	#7160e8ff	-
+PivotText	#000000ff	-
+SectionDivider	#3d3d3dff	-
+SectionHeaderText	#000000ff	-
+SupportText	#fafafaff	-
+[04ba5a31-6d4d-4225-9194-2e38a9175e31]	VSSearch
+ListItemBackgroundHover	#3d3d3dff	-
+ListItemBorderHover	#999999ff	-
+ListItemSupportTextHover	#fafafaff	-
+TabSelectionActive	#006cbeff	-
+WindowPanel	#2e2e2eff	-
+WindowPanelBorder	#424242ff	-
+WindowPanelSupportText	#d6d6d6ff	-
+WindowPanelTabDivider	#3d3d3dff	-
+WindowPanelText	-	#fafafaff
+[9e505e47-0d0d-4681-8c9c-baa2a07771b7]	ClientDiagnosticsTools
+GridCellBorder	#f1f1f1ff	-
+InactiveSelectedBackgroundColor	#3f3f46ff	-
+InactiveSelectedText	#f1f1f1ff	-
+MouseOverBackgroundColor	#3f3f40ff	-
+MouseOverText	#f1f1f1ff	-
+SelectedBackgroundColor	#3213f0ff	-
+SelectedText	#ffffffff	-
+DetailPane	#2c2c2fff	-
+FocusDots	-	#46464aff
+GridColumnSizer	#3f3f46ff	-
+GridHeaderHover	#3f3f40ff	#999999ff
+GridHeaderText	-	#999999ff
+Menu	#1b1b1cff	-
+MenuBorder	#333337ff	-
+MenuFocus	#55555572	#f1f1f1ff
+MenuHover	#333334ff	#f1f1f1ff
+Progress	#3399ffff	-
+Splitter	#2d2d30ff	-
+WatermarkText	-	#999999ff
+NetworkCacheSelectedText	-	#fefcc8ff
+NetworkCacheBlurText	-	#fefcc8ff
+NetworkErrorSelectedText	-	#e61e27ff
+NetworkErrorBlurText	-	#e61e27ff
+NetworkToolbarButtonTextColor	-	#f1f1f1ff
+NetworkToolbarButtonHoverTextColor	-	#f1f1f1ff
+NetworkToolbarButtonPopupTextColor	-	#f1f1f1ff
+NetworkToolbarButtonPressedTextColor	-	#f1f1f1ff
+NetworkGridSecondaryHighlighted	-	#fefcc8ff
+NetworkGridSecondarySelected	-	#fefcc8ff
+NetworkHeaderBackground	#2d2d30ff	-
+[4ec0c2e0-c165-47be-9f29-2d2b73ad3e93]	ClientDiagnosticsMemory
+DropDownButton	#2d2d30ff	-
+DropDownButtonHover	#3e3e40ff	-
+SnapshotButton	#1b1b1cff	-
+SnapshotButtonActive	#007accff	#ffffffff
+SnapshotButtonBorder	#555555ff	-
+SnapshotButtonBorderActive	#3399ffff	-
+SnapshotButtonBorderHover	#38373aff	-
+SnapshotButtonDisabled	#2d2d30ff	-
+SnapshotButtonDisabledText	-	#434346ff
+SnapshotButtonHover	#38373aff	#0097fbff
+SnapshotDiffAddedText	-	#75bf5bff
+SnapshotDiffModifiedText	-	#79d3f0ff
+SnapshotMessagesBorder	#333337ff	-
+SnapshotTile	#1b1b1cff	-
+SnapshotTileBaselineText	-	#999999ff
+SnapshotTileBorder	#555555ff	-
+SnapshotTileErrorText	-	#ff0000ff
+SnapshotTileHeader	#2d2d30ff	#3399ffff
+TabHeader	#272729ff	-
+TabText	-	#999999ff
+TabHover	#2d2d30ff	#55aaffff
+[694a8994-9208-45d6-bf31-c58f96236fbe]	ClientDiagnosticsTimeline
+GraphBorder	#555555ff	-
+DropDownButtonHover	#3e3e40ff	-
+[2e129498-0d2d-43ca-94d6-c652c0132543]	CommonDocumentCard
+CardText	#f1f1f1ff	-
+CardHeaderText	#f1f1f1ff	-
+CardHyperlinkHover	#55aaffff	-
+CardShadow1Hover	#0000002d	-
+CardPanel	#2d2d2dff	-
+CardTagText	#ffffffff	-
+CardTag	#525151ff	-
+CardShadow1	#0000001e	-
+Accent01	#a79cf1ff	-
+Accent02	#a79cf1e5	-
+Accent03	#a79cf1cc	-
+Accent04	#9184ee66	-
+Neutral01	#c3c3c399	-
+Neutral02	#c3c3c366	-
+Neutral03	#c3c3c333	-
+Neutral04	#00000080	-
+Neutral05	#000000ff	-
+Neutral06	#ffffff85	-
+[f8a8b2a5-dd35-43f6-a382-fd6a61325c22]	DiagnosticsHub
+Border	#555555ff	-
+GraphLine	#333337ff	-
+Hyperlink	#00bbffff	-
+HyperlinkHover	#55aaffff	-
+TreeContentSelectedHyperlink	#00bbffff	-
+TreeContentSelectedHyperlinkHover	#55aaffff	-
+RulerSlider	#f1f1f1ff	-
+RulerSliderActive	#007accff	-
+RulerTickmark	#555555ff	-
+SwimlaneBorder	#555555ff	-
+ToolbarTextDisabled	#656565ff	-
+VizSurfaceBrown	#ddc3b0ff	-
+VizSurfaceGold	#eddea6ff	-
+VizSurfaceGreen	#a0d8a0ff	-
+VizSurfacePlum	#a79cf1ff	-
+VizSurfaceRed	#f1bbbdff	-
+VizSurfaceStrongBlue	#a9d3f2ff	-
+[a128c60e-947c-4f26-95c9-fb4b3d53547f]	DetailsView
+CommandBarMouseOverBackground	#2d2d30ff	-
+CommandBarHoverOverSelected	#2d2d30ff	-
+[02071ec8-0cf0-4822-af30-9f001537e7eb]	CpuUsageTool
+CallerCalleeFunctionGroupBackground	#252526ff	-
+CallerCalleeFunctionGroupBorder	#9fadc2ff	-
+CallerCalleeFunctionBackground	#2d2d30ff	-
+CallerCalleeFunctionBorder	#9fadc2ff	-
+CallerCalleeFunctionBackgroundHover	#3e3e40ff	-
+CallerCalleeFunctionBorderHover	#9fadc2ff	-
+CallerCalleeFunctionHighUsageBackground	#ad1c2bff	-
+CallerCalleeFunctionHighUsageBorder	#ff7971ff	-
+CallerCalleeFunctionHighUsageBackgroundHover	#d91f32ff	-
+CallerCalleeFunctionHighUsageBorderHover	#ff7971ff	-
+CallerCalleeFunctionLowUsageBackground	#341b1bff	-
+CallerCalleeFunctionLowUsageBorder	#ff7971ff	-
+CallerCalleeFunctionLowUsageBackgroundHover	#4b2b2bff	-
+CallerCalleeFunctionLowUsageBorderHover	#ff7971ff	-
+CallerCalleeTitleText	#ffffffff	-
+CallerCalleeSubTitleText	#656565ff	-
+FlatFunctionsUsageBarBackground	#427094ff	-
+TreeGridCellLabelText	#999999ff	-
+[7730ec54-ee62-4fd2-86cc-77071aabb206]	AI
+PrimaryHighlight	#a79cf1ff	-
+PromptSuggestionBorder	#a79cf15c	-
+TagAdornerBackground	#ffffff0f	-
+TagAdornerBorder	#515151ff	-
+TagAdornerForeground	#ffffffff	-
+[9e237087-2ccf-49c1-8c85-974b201581e3]	Chat
+BubbleOtherBackground	#1f1f1fff	-
+BubbleOtherBorder	#1f1f1fff	-
+BubbleSelfBackground	#a79cf129	-
+BubbleSelfBorder	#a79cf129	-
+[cf3994af-130f-4f0d-a84e-3601e4e357d9]	VisualProfiler
+HintText	#7c7c7cff	-
+[4aff231b-f28a-44f0-a66b-1beeb17cb920]	TeamExplorer
+ActionLinkItem	-	#0097fbff
+ActionLinkItemSelected	-	#ffffffff
+ActionLinkItemSelectedNotFocused	-	#0097fbff
+ActionLinkItemHover	-	#0097fbff
+ActionLinkItemDisabled	-	#656565ff
+Subdued	#999999ff	-
+TextBox	#333333ff	#f1f1f1ff
+TextBoxBorder	#6a6a75ff	-
+RequiredTextBoxBorder	#434346ff	-
+CodeReviewDiscussionItemSelected	#2d2d30ff	#f1f1f1ff
+CodeReviewDiscussionSelectedActionLink	#0097fbff	-
+TextBoxHintText	#999999ff	-
+ButtonDisabledBorder	#434346ff	-
+ButtonPressed	#007accff	#ffffffff
+ButtonMouseOverBorder	#6a6a75ff	-
+ButtonMouseOver	#54545cff	#f1f1f1ff
+ButtonDisabled	#252526ff	#6d6d6dff
+ButtonBorder	#54545cff	-
+Button	#3f3f46ff	#f1f1f1ff
+ButtonPressedBorder	#1c97eaff	-
+CallToActionButton	#007accff	#ffffffff
+CallToActionButtonBorder	#007accff	-
+CallToActionButtonDisabled	#252526ff	#6d6d6dff
+CallToActionButtonDisabledBorder	#434346ff	-
+CallToActionButtonMouseOver	#52b0efff	#ffffffff
+CallToActionButtonMouseOverBorder	#52b0efff	-
+CallToActionButtonPressed	#0e6198ff	#ffffffff
+CallToActionButtonPressedBorder	#0e6198ff	-
+InnerTabHeader	#333333ff	#f1f1f1ff
+InnerTabActive	#2d2d30ff	#f1f1f1ff
+InnerTabInactive	#333333ff	#f1f1f1ff
+InnerTabMouseOver	#3f3f46ff	#f1f1f1ff
+InnerTabPressed	#007accff	#ffffffff
+CodeReviewDiscussionDisabledActionLink	#999999ff	-
+TeamExplorerHomeDefaultIconFill	#0079ceff	-
+TeamExplorerHomeWITFamilyIconFill	#009eceff	-
+TeamExplorerHomeSCCFamilyIconFill	#68217aff	-
+TeamExplorerHomeBuildFamilyIconFill	#73828cff	-
+TeamExplorerHomeSCCGitFamilyIconFill	#f05033ff	-
+TeamExplorerHomeDocumentsFamilyIconFill	#f9c900ff	-
+TeamExplorerHomeReportsFamilyIconFill	#ae3cbaff	-
+TETileIconBackground	#3d3d3dff	-
+TETileListBackground	#2d2d2dff	-
+TETileListForeground	#ffffffff	-
+TETileIconBackgroundMouseOver	#525252ff	-
+TETileListBackgroundMouseOver	#3e3e40ff	-
+TETileListForegroundMouseOver	#ffffffff	-
+TETileIconBackgroundSelected	#386b9eff	-
+TETileListBackgroundSelected	#3399ffff	-
+TETileListForegroundSelected	#ffffffff	-
+VSLogoIconFill	#ffffffff	-
+VSTSLogoIconFill	#ffffffff	-
+EmbeddedDialog	#2c2c2fff	-
+[2138d120-456d-425e-80b5-88d2401fca23]	WorkItemEditor
+ActiveControl	#3399ffff	#ffffffff
+ActiveControlBorder	#3399ffff	-
+DefaultControl	#333333ff	#f1f1f1ff
+DefaultControlBorder	#6a6a75ff	-
+InvalidControl	#fefcc8ff	#1e1e1eff
+InvalidControlBorder	#6a6a75ff	-
+ReadOnlyControl	#333333ff	#a6a6a6ff
+ReadOnlyControlBorder	#434346ff	-
+ErrorControl	#333333ff	#a6a6a6ff
+ErrorControlBorder	#ff0000ff	-
+Form	#333333ff	#f1f1f1ff
+Label	#252526ff	#a6a6a6ff
+GroupBox	#333333ff	#a6a6a6ff
+TabItem	#2d2d30ff	#999999ff
+TabHeader	#2d2d30ff	#f1f1f1ff
+TabHeaderActive	#0097fbff	-
+TabHeaderHover	#55aaffff	-
+DropDownHover	#252526ff	#007accff
+DropDownPressed	#007accff	#ffffffff
+DropDownInactive	#3f3f46ff	#f1f1f1ff
+GridSortedCell	#38383dff	#f1f1f1ff
+Grid	#252526ff	#d0d2d3ff
+GridBorder	#3f3f46ff	-
+GridRowHeader	#252526ff	#999999ff
+GridColumnHeader	#252526ff	#999999ff
+GridActiveRowHeader	#3399ffff	#ffffffff
+GridActiveColumnHeader	#3399ffff	#ffffffff
+GridCell	#2d2d30ff	#d0d2d3ff
+GridActiveCell	#3399ffff	#ffffffff
+GridInactiveCell	#3f3f46ff	#f1f1f1ff
+HtmlControl	#f1f1f1ff	#1e1e1eff
+HtmlControlHyperlink	#0e70c0ff	-
+ButtonSelectedOverride	#252526ff	-
+GridColumnHeaderPressed	#007accff	#ffffffff
+GridColumnHeaderHover	#3e3e40ff	#ffffffff
+HtmlControlSecondaryText	#555555ff	-
+PromptText	#999999ff	-
+Tag	#424242ff	#ffffffff
+TagHover	#606060ff	#ffffffff
+TagActive	#3399ffff	#ffffffff
+TagHoverGlyphHover	#393939ff	#ffffffff
+TagHoverGlyphPressed	#007accff	#ffffffff
+TagActiveGlyphHover	#52b0efff	#ffffffff
+TagActiveGlyphPressed	#0e6198ff	#ffffffff
+TagActiveGlyphHoverBorder	-	#52b0efff
+TagActiveGlyphPressedBorder	-	#0e6198ff
+TagHoverGlyphHoverBorder	-	#393939ff
+TagHoverGlyphPressedBorder	-	#007accff
+TagButtonBorder	-	#424242ff
+[6be84f44-74e4-4e5f-aee9-1b930f431375]	VersionControl
+FolderDiffRed	#e51400ff	-
+AnnotateRegion	#252526ff	#f1f1f1ff
+AnnotateRegionSelected	#007accff	#ffffffff
+LineStagingHunkBorder	#0066ccff	-
+[fb17cf37-09ea-44a4-88a6-cd806fc6a24a]	ApplicationInsights
+ButtonBorder	#009bd8ff	-
+Button	#007accff	#ffffffff
+ButtonHover	#0573eeff	#ffffffff
+LandingPageBackground	#404040ff	#ffffffff
+LandingPageLetters	#ffffffff	-
+ComboBoxText	#ffffffff	-
+AIGrayText	#aaaaaaff	-
+Success	#008000ff	-
+Error	#ff4040ff	-
+TrendsAssistanceItemHeader	-	#ffa500ff
+TrendsShapesRegular	#409cd9ff	-
+TrendsShapesHighlighted	#ffd700ff	-
+StatusOK	#4eb543ff	-
+StatusPending	#e00000ff	-
+StatusWarning	#f1ca5dff	-
+AIPurple	#ffffffff	-
+LandingPageConstrastBackground	#292929ff	-
+BorderLightContrast	#1e1e1eff	-
+Squiggly	t3:001b0000	-
+LiveMetricsRequestStroke	#56b45dff	-
+LiveMetricsRequestFill	#294033ff	-
+LiveMetricsFailedRequestStroke	#ea485cff	-
+LiveMetricsFailedRequestFill	#4c2728ff	-
+SquigglyOrange	#ff942700	-
+[de7b1121-99a4-4708-aedf-15f40c9b332f]	CodeSenseControls
+SubduedText	#999999ff	-
+ActionLink	#0097fbff	-
+ActionLinkDisabled	#999999ff	-
+ActionLinkItem	-	#0097fbff
+ActionLinkItemSelected	-	#ffffffff
+ActionLinkItemDisabled	-	#656565ff
+ActionLinkItemSelectedNotFocused	-	#0097fbff
+ActionLinkItemHover	-	#0097fbff
+ItemHoverText	#f1f1f1ff	-
+ItemSelectedText	#3399ffff	#ffffffff
+BodyText	#f1f1f1ff	-
+DiffViewHighlight	#3f3f46ff	-
+SubduedBorder	#999999ff	-
+PopupSelected	#007accff	-
+PopupHover	#717171ff	-
+TextSelected	#ffffffff	-
+GrayText	#a2a4a5ff	-
+HeaderText	#a2a4a5ff	-
+TextHover	#f1f1f1ff	-
+GrayTextHover	#a2a4a5ff	-
+Popup	#424245ff	#f1f1f1ff
+PopupBorder	#92caf4ff	-
+PopupPinButtonHover	#686868ff	#f1f1f1ff
+PopupPinButtonMouseDown	#0e6198ff	#ffffffff
+YouAreHereText	#ffffffff	-
+YouAreHereBackground	#960000ff	-
+PopupSelectedInactive	#3f3f46ff	#ffffffff
+RankedItemsFirst	#903f8bff	-
+RankedItemsSecond	#117ad1ff	-
+RankedItemsThird	#71b252ff	-
+RankedItemsFourth	#79d7f2ff	-
+RankedItemsFifth	#b5b5b5ff	-
+ChartAxis	#a2a4a5ff	-
+ChartTickMark	#a2a4a5ff	-
+ChartSplitter	#dedfe7ff	-
+FileIndicatorPanelBorder	#a2a4a5ff	-
+[78d640b7-154a-4d1e-bbe8-fee14b3ccf29]	XamarinDesigner
+DeviceBorder	#a1a1a1ff	-
+DesignerSurfaceBackground	#1b1b1bff	-
+DialogErrorText	#e51400ff	-
+EditorColorSwatchBorder	#808080ff	-
+[abb9394c-8c5a-447e-b1b7-965e0b6abbc3]	TaskRunnerExplorerControls
+FocusVisual	#252526ff	#f1f1f1ff
+Button	#3f3f46ff	#f1f1f1ff
+ButtonBorder	#555555ff	-
+ButtonPressed	#007accff	#f1f1f1ff
+ButtonBorderPressed	#007accff	-
+ButtonHover	#3f3f46ff	#f1f1f1ff
+ButtonBorderHover	#007accff	-
+ButtonDisabled	#2d2d30ff	#656565ff
+ButtonBorderDisabled	#3f3f46ff	-
+ButtonFocused	#3f3f46ff	#f1f1f1ff
+ButtonBorderFocused	#007accff	-
+CheckBoxText	#f1f1f1ff	-
+CheckBoxTextHover	#007accff	-
+CheckBoxTextPressed	#007accff	-
+CheckBoxTextDisabled	#656565ff	-
+CheckBoxTextFocused	#007accff	-
+CheckBoxBackground	#252526ff	-
+CheckBoxBackgroundHover	#1f1f20ff	-
+CheckBoxBackgroundPressed	#007accff	-
+CheckBoxBackgroundDisabled	#2d2d30ff	-
+CheckBoxBackgroundFocused	#1f1f20ff	-
+CheckBoxBorder	#999999ff	-
+CheckBoxBorderHover	#007accff	-
+CheckBoxBorderPressed	#007accff	-
+CheckBoxBorderDisabled	#434346ff	-
+CheckBoxBorderFocused	#007accff	-
+CheckBoxGlyph	#f1f1f1ff	-
+CheckBoxGlyphHover	#f1f1f1ff	-
+CheckBoxGlyphPressed	#f1f1f1ff	-
+CheckBoxGlyphDisabled	#656565ff	-
+CheckBoxGlyphFocused	#f1f1f1ff	-
+ComboBoxBackground	#333337ff	-
+ComboBoxBorder	#434346ff	-
+ComboBoxText	#f1f1f1ff	-
+ComboBoxSeparator	#333337ff	-
+ComboBoxGlyph	#999999ff	-
+ComboBoxGlyphBackground	#333337ff	-
+ComboBoxBackgroundDisabled	#2d2d30ff	-
+ComboBoxBorderDisabled	#434346ff	-
+ComboBoxTextDisabled	#656565ff	-
+ComboBoxSeparatorDisabled	#2d2d30ff	-
+ComboBoxGlyphDisabled	#656565ff	-
+ComboBoxGlyphBackgroundDisabled	#2d2d30ff	-
+ComboBoxBackgroundPressed	#3f3f46ff	-
+ComboBoxBorderPressed	#007accff	-
+ComboBoxTextPressed	#ffffffff	-
+ComboBoxSeparatorPressed	#007accff	-
+ComboBoxGlyphPressed	#ffffffff	-
+ComboBoxGlyphBackgroundPressed	#007accff	-
+ComboBoxBackgroundHover	#3f3f46ff	-
+ComboBoxBorderHover	#007accff	-
+ComboBoxTextHover	#ffffffff	-
+ComboBoxSeparatorHover	#007accff	-
+ComboBoxGlyphHover	#007accff	-
+ComboBoxGlyphBackgroundHover	#1f1f20ff	-
+ComboBoxBackgroundFocused	#3f3f46ff	-
+ComboBoxBorderFocused	#007accff	-
+ComboBoxTextFocused	#ffffffff	-
+ComboBoxSeparatorFocused	#007accff	-
+ComboBoxGlyphFocused	#007accff	-
+ComboBoxGlyphBackgroundFocused	#3f3f46ff	-
+ComboBoxListItemBackgroundHover	#3f3f46ff	-
+ComboBoxListItemBorderHover	#3f3f46ff	-
+ComboBoxListItemTextHover	#ffffffff	-
+ComboBoxListItemText	#ffffffff	-
+ComboBoxListBackground	#1f1f1cff	-
+ComboBoxListBorder	#3f3f46ff	-
+ComboBoxSelection	#007accff	-
+ComboBoxListBackgroundShadow	#00000019	-
+ComboBoxTextInputSelection	#007acc66	-
+SecondaryTabBackground	#3f3f46ff	-
+SecondaryTabBorder	#3f3f46ff	-
+SecondaryTabText	#f1f1f1ff	-
+SecondaryTabGlyph	#f1f1f1ff	-
+SecondaryTabHoverBackground	#333337ff	-
+SecondaryTabHoverBorder	#333337ff	-
+SecondaryTabHoverText	#f1f1f1ff	-
+SecondaryTabHoverGlyph	#f1f1f1ff	-
+SecondaryTabHoverGlyphHover	#ffffffff	-
+SecondaryTabHoverGlyphHoverBackground	#1c97eaff	-
+SecondaryTabHoverGlyphHoverBorder	#1c97eaff	-
+SecondaryTabHoverGlyphPressed	#ffffffff	-
+SecondaryTabHoverGlyphPressedBackground	#0e6198ff	-
+SecondaryTabHoverGlyphPressedBorder	#0e6198ff	-
+SecondaryTabPressedBackground	#333337ff	-
+SecondaryTabPressedBorder	#333337ff	-
+SecondaryTabPressedText	#f1f1f1ff	-
+SecondaryTabPressedGlyphPressed	#f1f1f1ff	-
+SecondarySelectedTabBackground	#252526ff	-
+SecondarySelectedTabBorder	#3f3f46ff	-
+SecondarySelectedTabText	#f1f1f1ff	-
+SecondarySelectedTabGlyph	#f1f1f1ff	-
+SecondarySelectedTabGlyphHover	#ffffffff	-
+SecondarySelectedTabGlyphHoverBackground	#1c97eaff	-
+SecondarySelectedTabGlyphHoverBorder	#1c97eaff	-
+SecondarySelectedTabGlyphPressed	#ffffffff	-
+SecondarySelectedTabGlyphPressedBackground	#0e6198ff	-
+SecondarySelectedTabGlyphPressedBorder	#0e6198ff	-
+SecondaryTabFocusedBackground	#333337ff	-
+SecondaryTabFocusedBorder	#333337ff	-
+SecondaryTabFocusedText	#f1f1f1ff	-
+SecondaryTabFocusedGlyph	#f1f1f1ff	-
+SecondaryTabFocusedGlyphHover	#ffffffff	-
+SecondaryTabFocusedGlyphHoverBackground	#1c97eaff	-
+SecondaryTabFocusedGlyphHoverBorder	#1c97eaff	-
+SecondaryTabFocusedGlyphPressed	#ffffffff	-
+SecondaryTabFocusedGlyphPressedBackground	#0e6198ff	-
+SecondaryTabFocusedGlyphPressedBorder	#0e6198ff	-
+CustomTabText	#f1f1f1ff	-
+CustomTabHoverBackground	#333337ff	-
+CustomTabHoverBorder	#333337ff	-
+CustomTabHoverText	#f1f1f1ff	-
+CustomTabPressedBackground	#333337ff	-
+CustomTabPressedBorder	#333337ff	-
+CustomTabPressedText	#f1f1f1ff	-
+CustomSelectedTabBackground	#252526ff	-
+CustomSelectedTabBorder	#3f3f46ff	-
+CustomSelectedTabText	#f1f1f1ff	-
+[af57483a-a3e2-4330-a7cd-21f3dc681594]	Task Runner Explorer
+PlainText	#000000ff	#c0c0c0ff
+SelectedText	-	#000000ff
+InactiveSelectedText	-	#000000ff
